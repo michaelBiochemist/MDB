@@ -33,7 +33,7 @@ def get_spark(app_name: str = "mikeformation") -> SparkSession:
         .config("spark.sql.catalog.spark_catalog.type", "hive")
         .config("spark.sql.catalog.local", "org.apache.iceberg.spark.SparkCatalog")
         .config("spark.sql.catalog.local.type", "hadoop")
-        .config("spark.sql.catalog.local.warehouse", "$PWD/data/warehouse")
+        .config("spark.sql.catalog.local.warehouse", "data/warehouse")
         .config("spark.sql.defaultCatalog", "local")
 
         # Spark Configurations
