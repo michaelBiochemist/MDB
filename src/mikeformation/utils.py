@@ -206,7 +206,7 @@ class JsonFile(Transform):
         data = self.make()
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with open(self.path, "w") as f:
-            json.dump(data, f)
+            json.dump(data, f, indent=4, default=str)
 
     def load(self) -> dict:
         logger.info(f"Loading file {self.name}")

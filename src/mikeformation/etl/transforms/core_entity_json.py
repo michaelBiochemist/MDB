@@ -20,12 +20,17 @@ class CoreEntryJson(JsonFile):
                 UNION ALL
                 SELECT bound_form_pdbid AS pdb_code FROM df_psc_protein
             )
-        """
+            """
         )
         pdb_codes = [row.pdb_code for row in df_pdb_codes.collect()]
         results = list()
-        for pdb_code in pdb_codes:
-            url = f"https://data.rcsb.org/rest/v1/core/entry/{pdb_code}"  # noqa: E501
-            r = requests.get(url, verify=False)
-            results.append(r.json)
+        for i, pdb_code in enumerate(pdb_codes, start=1):
+            try:
+                logger.info(f"Downloading data for pdb_code {i} of {len(pdb_codes)}: {pdb_code}")
+                url = f"https://data.rcsb.org/rest/v1/core/entry/{pdb_code}"  # noqa: E501
+                r = requests.get(url, verify=False)
+                results.append(r.json)
+            except Exception as e:
+                raise e
+
         return results
