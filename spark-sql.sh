@@ -31,4 +31,5 @@ exec "${SPARK_HOME}"/bin/spark-submit \
     --conf spark.sql.catalog.local=org.apache.iceberg.spark.SparkCatalog \
     --conf spark.sql.catalog.local.type=hadoop \
     --conf spark.sql.catalog.local.warehouse=data/warehouse \
-    --conf spark.sql.defaultCatalog=local
+    --conf spark.sql.defaultCatalog=local \
+    --hiveconf hive.cli.print.header=true
