@@ -17,7 +17,7 @@ def runner(args: argparse.Namespace) -> None:
 
     file_lookup: dict[str, HtmlFile] = dict()
     for extract in extracts:
-        e: HtmlFile = extract(base_path=Path("data/html"))
+        e: HtmlFile = extract(base_path=Path("data"))
         if not e.exists:
             e.download()
         file_lookup[e.name] = e
