@@ -4,7 +4,7 @@ from pathlib import Path
 
 from mikeformation.etl.transform import transforms
 from mikeformation.etl.extract import extracts
-from mikeformation.utils import get_spark, Transform, HtmlFile
+from mikeformation.utils import get_spark, Transform, ApiFile, HtmlFile
 
 logger = logging.getLogger(__name__)
 
@@ -15,11 +15,11 @@ def runner(args: argparse.Namespace) -> None:
     catalog_name = "local"
     schema_name = "mike"
 
-    file_lookup: dict[str, HtmlFile] = dict()
+    file_lookup: dict[str, ApiFile | HtmlFile] = dict()
     for extract in extracts:
-        e: HtmlFile = extract(base_path=Path("data"))
+        e: ApiFile | HtmlFile = extract(base_path=Path("data"))
         if not e.exists:
-            e.download()
+            e.save()
         file_lookup[e.name] = e
 
     for transform in transforms:

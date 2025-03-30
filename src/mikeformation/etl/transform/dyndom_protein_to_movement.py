@@ -29,7 +29,7 @@ class DyndomProteinToMovement(Transform):
     )
 
     def df(self) -> DataFrame:
-        html_parser = self.file_lookup["dyndom_protein_to_movement"].html
+        html_parser = self.file_lookup["dyndom_protein_to_movement"].load()
 
         table = html_parser.find_all("table")[1]
         data = list()

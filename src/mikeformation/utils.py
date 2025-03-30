@@ -1,6 +1,7 @@
 import logging
-from dataclasses import dataclass, field
+import json
 from pathlib import Path
+from typing import Any, Literal
 
 import requests
 from bs4 import BeautifulSoup
@@ -43,16 +44,58 @@ def load_html_file(html_file: Path) -> BeautifulSoup:
         html = f.read()
     return BeautifulSoup(html, features="html.parser")
 
-
-class HtmlFile:
+class UrlFile:
     name: str
-    url: str
 
     def __init__(self, base_path: Path):
         self.base_path = Path(base_path) if not isinstance(base_path, Path) else base_path
 
         if self.name is None:
             raise NotImplementedError("name is required")
+
+    @property
+    def path(self) -> Path:
+        raise NotImplementedError()
+
+    @property
+    def exists(self) -> bool:
+        return self.path.exists()
+
+    def save(self) -> None:
+        raise NotImplementedError()
+
+    def load(self) -> Any:
+        raise NotImplementedError()
+
+
+class ApiFile(UrlFile):
+
+    def __init__(self, base_path: Path):
+        super().__init__(base_path=base_path)
+
+    @property
+    def path(self) -> Path:
+        return self.base_path.joinpath("json").joinpath(f"{self.name}.json")
+
+    def load(self) -> dict:
+        with open(self.path) as f:
+            return json.load(f)
+
+    def save(self) -> None:
+        r = requests.get(self.url, verify=False)
+        data = r.json
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with open(self.path, "w") as f:
+            json.dump(data, f)
+
+
+class HtmlFile(UrlFile):
+    name: str
+    url: str
+
+    def __init__(self, base_path: Path):
+        super().__init__(base_path=base_path)
+
         if self.url is None:
             raise NotImplementedError("url is required")
 
@@ -60,23 +103,17 @@ class HtmlFile:
     def path(self) -> Path:
         return self.base_path.joinpath("html").joinpath(f"{self.name}.html")
 
-    def download(self) -> Path:
+    def save(self) -> None:
         r = requests.get(self.url, verify=False)
-        html = r.text
+        data = r.text
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with open(self.path, "w") as f:
-            f.write(html)
-        return self.path
+            f.write(data)
 
-    @property
-    def exists(self) -> bool:
-        return self.path.exists()
-
-    @property
-    def html(self) -> BeautifulSoup:
+    def load(self) -> BeautifulSoup:
         with open(self.path) as f:
-            html = f.read()
-        return BeautifulSoup(html, features="html.parser")
+            return BeautifulSoup(f.read(), features="html.parser")
+
 
 
 class Transform:
