@@ -58,7 +58,7 @@ class HtmlFile:
 
     @property
     def path(self) -> Path:
-        return self.base_path.joinpath(f"{self.name}.html")
+        return self.base_path.joinpath("html").joinpath(f"{self.name}.html")
 
     def download(self) -> Path:
         r = requests.get(self.url, verify=False)
