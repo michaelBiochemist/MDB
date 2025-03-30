@@ -18,7 +18,7 @@ class DynDomMovementRunDetails(SparkDataFrame):
         StructField("conformer_2_pdbid", dataType=StringType()),
         StructField("conformer_2_chain", dataType=StringType()),
         StructField("window_length", dataType=IntegerType()),
-        StructField("minimum_ratio", dataType=DecimalType(2,1)),
+        StructField("minimum_ratio", dataType=DecimalType(10,9)),
         StructField("minimum_domain_size", dataType=IntegerType()),
     ])
 
