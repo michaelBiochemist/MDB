@@ -162,7 +162,7 @@ class Transform:
             for t in self.spark.catalog.listTables(dbName=self.schema_name, pattern=self.name):
                 if t.name == self.name:
                     return True
-        except:  # noqa: E722
+        except:
             return False
 
     def save(self) -> None:
