@@ -12,6 +12,7 @@ import requests
 from pyspark.sql import SparkSession
 from pyspark.sql.dataframe import DataFrame
 from pyspark.sql.types import StructType
+from pyspark.sql import functions as F
 
 logger = logging.getLogger(__name__)
 
@@ -249,7 +250,7 @@ class SparkDataFrame(Transform):
 
     def save(self) -> None:
         logger.info(f"Saving table {self.table_id}")
-        df = self.make()
+        df = self.make().select([F.col(c.name).cast(c.dataType) for c in self.schema])
         df.write.saveAsTable(self.table_id, format="parquet", mode="overwrite")
 
     def load(self) -> DataFrame:
