@@ -1,0 +1,3747 @@
+{
+    "rcsb_cluster_membership": [
+        {
+            "cluster_id": 218195,
+            "identity": 100
+        },
+        {
+            "cluster_id": 438,
+            "identity": 95
+        },
+        {
+            "cluster_id": 430,
+            "identity": 90
+        },
+        {
+            "cluster_id": 151,
+            "identity": 70
+        },
+        {
+            "cluster_id": 46,
+            "identity": 50
+        },
+        {
+            "cluster_id": 81,
+            "identity": 30
+        }
+    ],
+    "entity_poly": {
+        "nstd_linkage": "no",
+        "nstd_monomer": "no",
+        "pdbx_seq_one_letter_code": "AAKDVKFGNDAGVKMLRGVNVLADAVKVTLGPKGRNVVLDKSFGAPTITKDGVSVAREIELEDKFENMGAQMVKEVASKANDAAGDGTTTATVLAQAIITEGLKAVAAGMNPMDLKRGIDKAVTVAVEELKALSVPCSDSKAIAQVGTISANSDETVGKLIAEAMDKVGKEGVITVEDGTGLQDELDVVEGMQFDRGYLSPYFINKPETGAVELESPFILLADKKISNIREMLPVLEAVAKAGKPLLIIAEDVEGEALATLVVNTMRGIVKVAAVKAPGFGDRRKAMLQDIATLTGGTVISEEIGMELEKATLEDLGQAKRVVINKDTTTIIDGVGEEAAIQGRVAQIRQQIEEATSDYDREKLQERVAKLAGGVAVIKVGAATEVEMKEKKARVEDALHATRAAVEEGVVAGGGVALIRVASKLADLRGQNADQNVGIKVALRAMEAPLRQIVLNCGEEPSVVANTVKGGDGNYGYNAATEEYGNMIDMGILDPTKVTRSALQYAASVAGLMITTECMVTDLPKNDAADLGAAGGMGGMGGMGGMM",
+        "pdbx_seq_one_letter_code_can": "AAKDVKFGNDAGVKMLRGVNVLADAVKVTLGPKGRNVVLDKSFGAPTITKDGVSVAREIELEDKFENMGAQMVKEVASKANDAAGDGTTTATVLAQAIITEGLKAVAAGMNPMDLKRGIDKAVTVAVEELKALSVPCSDSKAIAQVGTISANSDETVGKLIAEAMDKVGKEGVITVEDGTGLQDELDVVEGMQFDRGYLSPYFINKPETGAVELESPFILLADKKISNIREMLPVLEAVAKAGKPLLIIAEDVEGEALATLVVNTMRGIVKVAAVKAPGFGDRRKAMLQDIATLTGGTVISEEIGMELEKATLEDLGQAKRVVINKDTTTIIDGVGEEAAIQGRVAQIRQQIEEATSDYDREKLQERVAKLAGGVAVIKVGAATEVEMKEKKARVEDALHATRAAVEEGVVAGGGVALIRVASKLADLRGQNADQNVGIKVALRAMEAPLRQIVLNCGEEPSVVANTVKGGDGNYGYNAATEEYGNMIDMGILDPTKVTRSALQYAASVAGLMITTECMVTDLPKNDAADLGAAGGMGGMGGMGGMM",
+        "pdbx_strand_id": "A,B,C,D,E,F,G,H,I,J,K,L,M,N",
+        "rcsb_artifact_monomer_count": 0,
+        "rcsb_conflict_count": 0,
+        "rcsb_deletion_count": 0,
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_insertion_count": 0,
+        "rcsb_mutation_count": 0,
+        "rcsb_non_std_monomer_count": 0,
+        "rcsb_sample_sequence_length": 547,
+        "type": "polypeptide(L)"
+    },
+    "entity_src_gen": [
+        {
+            "gene_src_genus": "Escherichia",
+            "host_org_genus": "Escherichia",
+            "pdbx_alt_source_flag": "sample",
+            "pdbx_gene_src_ncbi_taxonomy_id": "562",
+            "pdbx_gene_src_scientific_name": "Escherichia coli",
+            "pdbx_host_org_ncbi_taxonomy_id": "562",
+            "pdbx_host_org_scientific_name": "Escherichia coli",
+            "pdbx_src_id": 1
+        }
+    ],
+    "rcsb_entity_host_organism": [
+        {
+            "ncbi_common_names": [
+                "Bacillus coli",
+                "Bacterium coli",
+                "Bacterium coli commune",
+                "E. coli",
+                "Enterococcus coli",
+                "Escherichia/Shigella coli"
+            ],
+            "ncbi_parent_scientific_name": "Bacteria",
+            "ncbi_scientific_name": "Escherichia coli",
+            "ncbi_taxonomy_id": 562,
+            "pdbx_src_id": 1,
+            "provenance_source": "Primary Data",
+            "scientific_name": "Escherichia coli",
+            "taxonomy_lineage": [
+                {
+                    "depth": 1,
+                    "id": "131567",
+                    "name": "cellular organisms"
+                },
+                {
+                    "depth": 1,
+                    "id": "131567",
+                    "name": "biota"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "Bacteria"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "Bacteria (ex Cavalier-Smith 1987)"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "Bacteria Woese et al. 2024"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "Bacteriobiota"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "eubacteria"
+                },
+                {
+                    "depth": 3,
+                    "id": "3379134",
+                    "name": "Pseudomonadati"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "Pseudomonadota"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "\"Alphaproteobacteriota\" Whitman et al. 2018"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "Alphaproteobacteriota"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "Proteobacteria"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "Proteobacteriota"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "purple photosynthetic bacteria and relatives"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "Gammaproteobacteria"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "Proteobacteria gamma subdivision"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "Pseudomonadia"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "Purple bacteria, gamma subdivision"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "gamma proteobacteria"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "gamma subdivision"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "gamma subgroup"
+                },
+                {
+                    "depth": 6,
+                    "id": "91347",
+                    "name": "Enterobacterales"
+                },
+                {
+                    "depth": 6,
+                    "id": "91347",
+                    "name": "Enterobacteriaceae and related endosymbionts"
+                },
+                {
+                    "depth": 6,
+                    "id": "91347",
+                    "name": "Enterobacteriaceae group"
+                },
+                {
+                    "depth": 6,
+                    "id": "91347",
+                    "name": "Enterobacteriales"
+                },
+                {
+                    "depth": 7,
+                    "id": "543",
+                    "name": "Enterobacteriaceae"
+                },
+                {
+                    "depth": 7,
+                    "id": "543",
+                    "name": "Enterobacteraceae"
+                },
+                {
+                    "depth": 8,
+                    "id": "561",
+                    "name": "Escherichia"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Escherichia coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Bacillus coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Bacterium coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Bacterium coli commune"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "E. coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Enterococcus coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Escherichia/Shigella coli"
+                }
+            ]
+        }
+    ],
+    "rcsb_entity_source_organism": [
+        {
+            "ncbi_common_names": [
+                "Bacillus coli",
+                "Bacterium coli",
+                "Bacterium coli commune",
+                "E. coli",
+                "Enterococcus coli",
+                "Escherichia/Shigella coli"
+            ],
+            "ncbi_parent_scientific_name": "Bacteria",
+            "ncbi_scientific_name": "Escherichia coli",
+            "ncbi_taxonomy_id": 562,
+            "pdbx_src_id": 1,
+            "provenance_source": "Primary Data",
+            "scientific_name": "Escherichia coli",
+            "source_type": "genetically engineered",
+            "taxonomy_lineage": [
+                {
+                    "depth": 1,
+                    "id": "131567",
+                    "name": "cellular organisms"
+                },
+                {
+                    "depth": 1,
+                    "id": "131567",
+                    "name": "biota"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "Bacteria"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "Bacteria (ex Cavalier-Smith 1987)"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "Bacteria Woese et al. 2024"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "Bacteriobiota"
+                },
+                {
+                    "depth": 2,
+                    "id": "2",
+                    "name": "eubacteria"
+                },
+                {
+                    "depth": 3,
+                    "id": "3379134",
+                    "name": "Pseudomonadati"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "Pseudomonadota"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "\"Alphaproteobacteriota\" Whitman et al. 2018"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "Alphaproteobacteriota"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "Proteobacteria"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "Proteobacteriota"
+                },
+                {
+                    "depth": 4,
+                    "id": "1224",
+                    "name": "purple photosynthetic bacteria and relatives"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "Gammaproteobacteria"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "Proteobacteria gamma subdivision"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "Pseudomonadia"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "Purple bacteria, gamma subdivision"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "gamma proteobacteria"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "gamma subdivision"
+                },
+                {
+                    "depth": 5,
+                    "id": "1236",
+                    "name": "gamma subgroup"
+                },
+                {
+                    "depth": 6,
+                    "id": "91347",
+                    "name": "Enterobacterales"
+                },
+                {
+                    "depth": 6,
+                    "id": "91347",
+                    "name": "Enterobacteriaceae and related endosymbionts"
+                },
+                {
+                    "depth": 6,
+                    "id": "91347",
+                    "name": "Enterobacteriaceae group"
+                },
+                {
+                    "depth": 6,
+                    "id": "91347",
+                    "name": "Enterobacteriales"
+                },
+                {
+                    "depth": 7,
+                    "id": "543",
+                    "name": "Enterobacteriaceae"
+                },
+                {
+                    "depth": 7,
+                    "id": "543",
+                    "name": "Enterobacteraceae"
+                },
+                {
+                    "depth": 8,
+                    "id": "561",
+                    "name": "Escherichia"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Escherichia coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Bacillus coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Bacterium coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Bacterium coli commune"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "E. coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Enterococcus coli"
+                },
+                {
+                    "depth": 9,
+                    "id": "562",
+                    "name": "Escherichia/Shigella coli"
+                }
+            ]
+        }
+    ],
+    "rcsb_polymer_entity": {
+        "formula_weight": 57.13,
+        "pdbx_description": "groEL protein",
+        "pdbx_mutation": "R13G, A126V",
+        "pdbx_number_of_molecules": 14,
+        "rcsb_multiple_source_flag": "N",
+        "rcsb_source_part_count": 1,
+        "rcsb_source_taxonomy_count": 1,
+        "src_method": "man",
+        "rcsb_ec_lineage": [
+            {
+                "depth": 1,
+                "id": "5",
+                "name": "Isomerases"
+            },
+            {
+                "depth": 2,
+                "id": "5.6",
+                "name": "Isomerases altering macromolecular conformation"
+            },
+            {
+                "depth": 3,
+                "id": "5.6.1",
+                "name": "Enzymes altering polypeptide conformation or assembly"
+            },
+            {
+                "depth": 4,
+                "id": "5.6.1.7",
+                "name": "chaperonin ATPase"
+            }
+        ],
+        "rcsb_macromolecular_names_combined": [
+            {
+                "name": "groEL protein",
+                "provenance_code": "ECO:0000304",
+                "provenance_source": "PDB Preferred Name"
+            },
+            {
+                "name": "60 kDa chaperonin",
+                "provenance_code": "ECO:0000303",
+                "provenance_source": "PDB Synonym"
+            },
+            {
+                "name": "Protein Cpn60",
+                "provenance_code": "ECO:0000303",
+                "provenance_source": "PDB Synonym"
+            },
+            {
+                "name": "AMS",
+                "provenance_code": "ECO:0000303",
+                "provenance_source": "PDB Synonym"
+            }
+        ],
+        "rcsb_enzyme_class_combined": [
+            {
+                "depth": 4,
+                "ec": "5.6.1.7",
+                "provenance_source": "UniProt"
+            }
+        ],
+        "rcsb_polymer_name_combined": {
+            "names": [
+                "Chaperonin GroEL"
+            ],
+            "provenance_source": "UniProt Name"
+        }
+    },
+    "rcsb_polymer_entity_align": [
+        {
+            "provenance_source": "SIFTS",
+            "reference_database_accession": "P0A6F5",
+            "reference_database_name": "UniProt",
+            "aligned_regions": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 547,
+                    "ref_beg_seq_id": 2
+                }
+            ]
+        }
+    ],
+    "rcsb_polymer_entity_annotation": [
+        {
+            "annotation_id": "PF00118",
+            "assignment_version": "34.0",
+            "name": "TCP-1/cpn60 chaperonin family (Cpn60_TCP1)",
+            "provenance_source": "Pfam",
+            "type": "Pfam"
+        },
+        {
+            "annotation_id": "GO:0000287",
+            "name": "magnesium ion binding",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0043169",
+                    "name": "cation binding"
+                },
+                {
+                    "id": "GO:0000287",
+                    "name": "magnesium ion binding"
+                },
+                {
+                    "id": "GO:0043167",
+                    "name": "ion binding"
+                },
+                {
+                    "id": "GO:0005488",
+                    "name": "binding"
+                },
+                {
+                    "id": "GO:0003674",
+                    "name": "molecular_function"
+                },
+                {
+                    "id": "GO:0046872",
+                    "name": "metal ion binding"
+                },
+                {
+                    "id": "GO:0036094",
+                    "name": "small molecule binding"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0042026",
+            "name": "protein refolding",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0042026",
+                    "name": "protein refolding"
+                },
+                {
+                    "id": "GO:0044238",
+                    "name": "primary metabolic process"
+                },
+                {
+                    "id": "GO:0010467",
+                    "name": "gene expression"
+                },
+                {
+                    "id": "GO:0009059",
+                    "name": "macromolecule biosynthetic process"
+                },
+                {
+                    "id": "GO:0051604",
+                    "name": "protein maturation"
+                },
+                {
+                    "id": "GO:0006457",
+                    "name": "protein folding"
+                },
+                {
+                    "id": "GO:0009058",
+                    "name": "biosynthetic process"
+                },
+                {
+                    "id": "GO:0008150",
+                    "name": "biological_process"
+                },
+                {
+                    "id": "GO:0008152",
+                    "name": "metabolic process"
+                },
+                {
+                    "id": "GO:0009987",
+                    "name": "cellular process"
+                },
+                {
+                    "id": "GO:0019538",
+                    "name": "protein metabolic process"
+                },
+                {
+                    "id": "GO:0043170",
+                    "name": "macromolecule metabolic process"
+                }
+            ]
+        },
+        {
+            "annotation_id": "IPR027413",
+            "name": "GroEL-like equatorial domain superfamily",
+            "provenance_source": "UNIPROT",
+            "type": "InterPro",
+            "annotation_lineage": [
+                {
+                    "id": "IPR027413",
+                    "name": "GroEL-like equatorial domain superfamily"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0005524",
+            "name": "ATP binding",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0005488",
+                    "name": "binding"
+                },
+                {
+                    "id": "GO:0032559",
+                    "name": "adenyl ribonucleotide binding"
+                },
+                {
+                    "id": "GO:0000166",
+                    "name": "nucleotide binding"
+                },
+                {
+                    "id": "GO:0032555",
+                    "name": "purine ribonucleotide binding"
+                },
+                {
+                    "id": "GO:0035639",
+                    "name": "purine ribonucleoside triphosphate binding"
+                },
+                {
+                    "id": "GO:1901265",
+                    "name": "nucleoside phosphate binding"
+                },
+                {
+                    "id": "GO:0043167",
+                    "name": "ion binding"
+                },
+                {
+                    "id": "GO:0017076",
+                    "name": "purine nucleotide binding"
+                },
+                {
+                    "id": "GO:0043168",
+                    "name": "anion binding"
+                },
+                {
+                    "id": "GO:0030554",
+                    "name": "adenyl nucleotide binding"
+                },
+                {
+                    "id": "GO:0005524",
+                    "name": "ATP binding"
+                },
+                {
+                    "id": "GO:1901363",
+                    "name": "heterocyclic compound binding"
+                },
+                {
+                    "id": "GO:0003674",
+                    "name": "molecular_function"
+                },
+                {
+                    "id": "GO:0097367",
+                    "name": "carbohydrate derivative binding"
+                },
+                {
+                    "id": "GO:0032553",
+                    "name": "ribonucleotide binding"
+                },
+                {
+                    "id": "GO:0036094",
+                    "name": "small molecule binding"
+                }
+            ]
+        },
+        {
+            "annotation_id": "IPR027410",
+            "name": "TCP-1-like chaperonin intermediate domain superfamily",
+            "provenance_source": "UNIPROT",
+            "type": "InterPro",
+            "annotation_lineage": [
+                {
+                    "id": "IPR027410",
+                    "name": "TCP-1-like chaperonin intermediate domain superfamily"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0016020",
+            "name": "membrane",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0110165",
+                    "name": "cellular anatomical structure"
+                },
+                {
+                    "id": "GO:0005575",
+                    "name": "cellular_component"
+                },
+                {
+                    "id": "GO:0016020",
+                    "name": "membrane"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0051082",
+            "name": "unfolded protein binding",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0051082",
+                    "name": "unfolded protein binding"
+                },
+                {
+                    "id": "GO:0005515",
+                    "name": "protein binding"
+                },
+                {
+                    "id": "GO:0005488",
+                    "name": "binding"
+                },
+                {
+                    "id": "GO:0003674",
+                    "name": "molecular_function"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0006457",
+            "name": "protein folding",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0006457",
+                    "name": "protein folding"
+                },
+                {
+                    "id": "GO:0009058",
+                    "name": "biosynthetic process"
+                },
+                {
+                    "id": "GO:0008150",
+                    "name": "biological_process"
+                },
+                {
+                    "id": "GO:0008152",
+                    "name": "metabolic process"
+                },
+                {
+                    "id": "GO:0009987",
+                    "name": "cellular process"
+                },
+                {
+                    "id": "GO:0044238",
+                    "name": "primary metabolic process"
+                },
+                {
+                    "id": "GO:0019538",
+                    "name": "protein metabolic process"
+                },
+                {
+                    "id": "GO:0043170",
+                    "name": "macromolecule metabolic process"
+                },
+                {
+                    "id": "GO:0010467",
+                    "name": "gene expression"
+                },
+                {
+                    "id": "GO:0009059",
+                    "name": "macromolecule biosynthetic process"
+                },
+                {
+                    "id": "GO:0051604",
+                    "name": "protein maturation"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0051085",
+            "name": "chaperone cofactor-dependent protein refolding",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0051085",
+                    "name": "chaperone cofactor-dependent protein refolding"
+                },
+                {
+                    "id": "GO:0044238",
+                    "name": "primary metabolic process"
+                },
+                {
+                    "id": "GO:0010467",
+                    "name": "gene expression"
+                },
+                {
+                    "id": "GO:0061077",
+                    "name": "chaperone-mediated protein folding"
+                },
+                {
+                    "id": "GO:0009059",
+                    "name": "macromolecule biosynthetic process"
+                },
+                {
+                    "id": "GO:0051604",
+                    "name": "protein maturation"
+                },
+                {
+                    "id": "GO:0006457",
+                    "name": "protein folding"
+                },
+                {
+                    "id": "GO:0009058",
+                    "name": "biosynthetic process"
+                },
+                {
+                    "id": "GO:0008150",
+                    "name": "biological_process"
+                },
+                {
+                    "id": "GO:0008152",
+                    "name": "metabolic process"
+                },
+                {
+                    "id": "GO:0009987",
+                    "name": "cellular process"
+                },
+                {
+                    "id": "GO:0019538",
+                    "name": "protein metabolic process"
+                },
+                {
+                    "id": "GO:0043170",
+                    "name": "macromolecule metabolic process"
+                },
+                {
+                    "id": "GO:0006458",
+                    "name": "'de novo' protein folding"
+                },
+                {
+                    "id": "GO:0051084",
+                    "name": "'de novo' post-translational protein folding"
+                }
+            ]
+        },
+        {
+            "annotation_id": "IPR001844",
+            "name": "Chaperonin Cpn60/GroEL",
+            "provenance_source": "UNIPROT",
+            "type": "InterPro",
+            "annotation_lineage": [
+                {
+                    "depth": 2,
+                    "id": "IPR001844",
+                    "name": "Chaperonin Cpn60/GroEL"
+                },
+                {
+                    "depth": 1,
+                    "id": "IPR002423",
+                    "name": "Chaperonin Cpn60/GroEL/TCP-1 family"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0019068",
+            "name": "virion assembly",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0019068",
+                    "name": "virion assembly"
+                },
+                {
+                    "id": "GO:0016032",
+                    "name": "viral process"
+                },
+                {
+                    "id": "GO:0008150",
+                    "name": "biological_process"
+                },
+                {
+                    "id": "GO:0019058",
+                    "name": "viral life cycle"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:1990220",
+            "name": "GroEL-GroES complex",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0032991",
+                    "name": "protein-containing complex"
+                },
+                {
+                    "id": "GO:0016465",
+                    "name": "chaperonin ATPase complex"
+                },
+                {
+                    "id": "GO:0110165",
+                    "name": "cellular anatomical structure"
+                },
+                {
+                    "id": "GO:0005575",
+                    "name": "cellular_component"
+                },
+                {
+                    "id": "GO:0005622",
+                    "name": "intracellular anatomical structure"
+                },
+                {
+                    "id": "GO:0101031",
+                    "name": "protein folding chaperone complex"
+                },
+                {
+                    "id": "GO:1990220",
+                    "name": "GroEL-GroES complex"
+                },
+                {
+                    "id": "GO:0005737",
+                    "name": "cytoplasm"
+                },
+                {
+                    "id": "GO:0005829",
+                    "name": "cytosol"
+                },
+                {
+                    "id": "GO:0140535",
+                    "name": "intracellular protein-containing complex"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0005829",
+            "name": "cytosol",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0110165",
+                    "name": "cellular anatomical structure"
+                },
+                {
+                    "id": "GO:0005575",
+                    "name": "cellular_component"
+                },
+                {
+                    "id": "GO:0005622",
+                    "name": "intracellular anatomical structure"
+                },
+                {
+                    "id": "GO:0005737",
+                    "name": "cytoplasm"
+                },
+                {
+                    "id": "GO:0005829",
+                    "name": "cytosol"
+                }
+            ]
+        },
+        {
+            "annotation_id": "IPR018370",
+            "name": "Chaperonin Cpn60, conserved site",
+            "provenance_source": "UNIPROT",
+            "type": "InterPro",
+            "annotation_lineage": [
+                {
+                    "id": "IPR018370",
+                    "name": "Chaperonin Cpn60, conserved site"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0016853",
+            "name": "isomerase activity",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0016853",
+                    "name": "isomerase activity"
+                },
+                {
+                    "id": "GO:0003824",
+                    "name": "catalytic activity"
+                },
+                {
+                    "id": "GO:0003674",
+                    "name": "molecular_function"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0009314",
+            "name": "response to radiation",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0050896",
+                    "name": "response to stimulus"
+                },
+                {
+                    "id": "GO:0008150",
+                    "name": "biological_process"
+                },
+                {
+                    "id": "GO:0009314",
+                    "name": "response to radiation"
+                },
+                {
+                    "id": "GO:0009628",
+                    "name": "response to abiotic stimulus"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0016887",
+            "name": "ATP hydrolysis activity",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0016462",
+                    "name": "pyrophosphatase activity"
+                },
+                {
+                    "id": "GO:0016887",
+                    "name": "ATP hydrolysis activity"
+                },
+                {
+                    "id": "GO:0017111",
+                    "name": "ribonucleoside triphosphate phosphatase activity"
+                },
+                {
+                    "id": "GO:0016818",
+                    "name": "hydrolase activity, acting on acid anhydrides, in phosphorus-containing anhydrides"
+                },
+                {
+                    "id": "GO:0016787",
+                    "name": "hydrolase activity"
+                },
+                {
+                    "id": "GO:0003674",
+                    "name": "molecular_function"
+                },
+                {
+                    "id": "GO:0016817",
+                    "name": "hydrolase activity, acting on acid anhydrides"
+                },
+                {
+                    "id": "GO:0003824",
+                    "name": "catalytic activity"
+                },
+                {
+                    "id": "GO:0140657",
+                    "name": "ATP-dependent activity"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0009408",
+            "name": "response to heat",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0050896",
+                    "name": "response to stimulus"
+                },
+                {
+                    "id": "GO:0006950",
+                    "name": "response to stress"
+                },
+                {
+                    "id": "GO:0008150",
+                    "name": "biological_process"
+                },
+                {
+                    "id": "GO:0009408",
+                    "name": "response to heat"
+                },
+                {
+                    "id": "GO:0009628",
+                    "name": "response to abiotic stimulus"
+                },
+                {
+                    "id": "GO:0009266",
+                    "name": "response to temperature stimulus"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0140662",
+            "name": "ATP-dependent protein folding chaperone",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0140662",
+                    "name": "ATP-dependent protein folding chaperone"
+                },
+                {
+                    "id": "GO:0003674",
+                    "name": "molecular_function"
+                },
+                {
+                    "id": "GO:0044183",
+                    "name": "protein folding chaperone"
+                },
+                {
+                    "id": "GO:0140657",
+                    "name": "ATP-dependent activity"
+                }
+            ]
+        },
+        {
+            "annotation_id": "IPR027409",
+            "name": "GroEL-like apical domain superfamily",
+            "provenance_source": "UNIPROT",
+            "type": "InterPro",
+            "annotation_lineage": [
+                {
+                    "id": "IPR027409",
+                    "name": "GroEL-like apical domain superfamily"
+                }
+            ]
+        },
+        {
+            "annotation_id": "GO:0042802",
+            "name": "identical protein binding",
+            "provenance_source": "UNIPROT",
+            "type": "GO",
+            "annotation_lineage": [
+                {
+                    "id": "GO:0042802",
+                    "name": "identical protein binding"
+                },
+                {
+                    "id": "GO:0005515",
+                    "name": "protein binding"
+                },
+                {
+                    "id": "GO:0005488",
+                    "name": "binding"
+                },
+                {
+                    "id": "GO:0003674",
+                    "name": "molecular_function"
+                }
+            ]
+        },
+        {
+            "annotation_id": "IPR002423",
+            "name": "Chaperonin Cpn60/GroEL/TCP-1 family",
+            "provenance_source": "UNIPROT",
+            "type": "InterPro",
+            "annotation_lineage": [
+                {
+                    "depth": 1,
+                    "id": "IPR002423",
+                    "name": "Chaperonin Cpn60/GroEL/TCP-1 family"
+                }
+            ]
+        }
+    ],
+    "rcsb_polymer_entity_container_identifiers": {
+        "asym_ids": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+        ],
+        "auth_asym_ids": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+        ],
+        "chem_comp_monomers": [
+            "ALA",
+            "ARG",
+            "ASN",
+            "ASP",
+            "CYS",
+            "GLN",
+            "GLU",
+            "GLY",
+            "HIS",
+            "ILE",
+            "LEU",
+            "LYS",
+            "MET",
+            "PHE",
+            "PRO",
+            "SER",
+            "THR",
+            "TYR",
+            "VAL"
+        ],
+        "entity_id": "1",
+        "entry_id": "1KP8",
+        "rcsb_id": "1KP8_1",
+        "reference_sequence_identifiers": [
+            {
+                "database_accession": "P0A6F5",
+                "database_name": "UniProt",
+                "entity_sequence_coverage": 1.0,
+                "provenance_source": "SIFTS",
+                "reference_sequence_coverage": 0.9981751824817519
+            }
+        ],
+        "uniprot_ids": [
+            "P0A6F5"
+        ]
+    },
+    "rcsb_polymer_entity_feature": [
+        {
+            "assignment_version": "34.0",
+            "feature_id": "PF00118",
+            "name": "TCP-1/cpn60 chaperonin family (Cpn60_TCP1)",
+            "provenance_source": "Pfam",
+            "type": "Pfam",
+            "feature_positions": [
+                {
+                    "beg_seq_id": 22,
+                    "end_seq_id": 524
+                }
+            ]
+        },
+        {
+            "name": "Hydropathy values",
+            "provenance_source": "biojava-7.1.1",
+            "type": "hydropathy",
+            "feature_positions": [
+                {
+                    "beg_seq_id": 5,
+                    "values": [
+                        -0.51,
+                        -1.1,
+                        -1.1,
+                        -0.71,
+                        0.14,
+                        -0.76,
+                        -0.11,
+                        0.0,
+                        -0.46,
+                        -0.11,
+                        0.74,
+                        0.16,
+                        0.67,
+                        0.62,
+                        1.26,
+                        0.66,
+                        0.43,
+                        1.4,
+                        1.01,
+                        1.01,
+                        1.32,
+                        1.28,
+                        0.81,
+                        0.43,
+                        0.39,
+                        0.14,
+                        -0.82,
+                        -0.78,
+                        -0.78,
+                        -0.23,
+                        -0.23,
+                        -0.58,
+                        -0.83,
+                        -0.49,
+                        -0.13,
+                        0.32,
+                        0.91,
+                        0.27,
+                        -0.28,
+                        -0.2,
+                        0.11,
+                        0.11,
+                        -0.19,
+                        -0.54,
+                        -0.03,
+                        -0.32,
+                        0.32,
+                        0.6,
+                        -0.4,
+                        -0.71,
+                        0.22,
+                        0.22,
+                        0.69,
+                        -0.17,
+                        -0.47,
+                        -1.37,
+                        -1.26,
+                        -1.14,
+                        -1.14,
+                        -1.43,
+                        -1.09,
+                        -1.31,
+                        -1.31,
+                        -0.71,
+                        0.19,
+                        -0.56,
+                        -0.56,
+                        0.3,
+                        0.29,
+                        0.24,
+                        -0.39,
+                        0.2,
+                        -0.4,
+                        -1.26,
+                        -0.62,
+                        -0.03,
+                        -0.54,
+                        -1.13,
+                        -1.09,
+                        -0.73,
+                        -1.01,
+                        -0.7,
+                        -0.11,
+                        -0.39,
+                        -0.12,
+                        0.34,
+                        0.93,
+                        0.59,
+                        0.87,
+                        1.44,
+                        2.02,
+                        1.74,
+                        1.43,
+                        0.92,
+                        0.92,
+                        0.29,
+                        0.88,
+                        1.14,
+                        0.84,
+                        0.54,
+                        0.58,
+                        1.18,
+                        0.83,
+                        0.23,
+                        0.88,
+                        0.29,
+                        0.24,
+                        -0.39,
+                        -1.09,
+                        -1.09,
+                        -0.8,
+                        -0.8,
+                        -1.06,
+                        -1.07,
+                        -0.21,
+                        -0.71,
+                        0.19,
+                        0.89,
+                        1.4,
+                        0.51,
+                        0.51,
+                        1.37,
+                        0.73,
+                        0.47,
+                        0.97,
+                        0.41,
+                        0.68,
+                        0.03,
+                        0.7,
+                        1.0,
+                        0.19,
+                        0.53,
+                        -0.1,
+                        -0.32,
+                        0.27,
+                        0.0,
+                        -0.21,
+                        -0.02,
+                        0.02,
+                        0.33,
+                        0.92,
+                        1.27,
+                        1.27,
+                        0.38,
+                        0.09,
+                        0.09,
+                        -0.77,
+                        -0.8,
+                        -0.26,
+                        -0.8,
+                        -1.14,
+                        -0.92,
+                        -0.03,
+                        0.26,
+                        0.26,
+                        0.84,
+                        1.13,
+                        0.28,
+                        -0.11,
+                        0.79,
+                        0.32,
+                        -0.61,
+                        -1.2,
+                        -0.86,
+                        -0.59,
+                        -0.3,
+                        0.01,
+                        0.91,
+                        0.06,
+                        -0.29,
+                        0.1,
+                        0.41,
+                        0.41,
+                        0.37,
+                        -0.52,
+                        -0.83,
+                        -1.69,
+                        -0.88,
+                        -0.88,
+                        -0.37,
+                        0.18,
+                        -0.17,
+                        -0.63,
+                        -0.03,
+                        -0.03,
+                        0.67,
+                        -0.14,
+                        -0.26,
+                        -0.77,
+                        -1.38,
+                        -0.57,
+                        -0.61,
+                        -1.0,
+                        -0.76,
+                        -0.76,
+                        0.13,
+                        0.24,
+                        -0.14,
+                        -0.18,
+                        -0.99,
+                        -0.98,
+                        -0.84,
+                        -0.5,
+                        -0.34,
+                        -1.23,
+                        -0.42,
+                        -0.38,
+                        -0.29,
+                        -0.08,
+                        0.31,
+                        0.86,
+                        1.08,
+                        1.03,
+                        1.62,
+                        0.81,
+                        0.77,
+                        0.42,
+                        1.1,
+                        0.7,
+                        -0.19,
+                        -0.11,
+                        -1.03,
+                        -1.62,
+                        -1.02,
+                        -0.17,
+                        0.09,
+                        0.06,
+                        0.57,
+                        0.57,
+                        0.27,
+                        1.23,
+                        1.82,
+                        1.18,
+                        0.96,
+                        1.09,
+                        0.19,
+                        -0.41,
+                        0.4,
+                        0.62,
+                        0.66,
+                        0.96,
+                        1.59,
+                        1.0,
+                        0.66,
+                        1.56,
+                        1.34,
+                        0.88,
+                        0.07,
+                        -0.23,
+                        -0.31,
+                        -0.31,
+                        0.0,
+                        0.81,
+                        0.81,
+                        1.67,
+                        1.32,
+                        1.63,
+                        1.64,
+                        0.72,
+                        0.48,
+                        1.06,
+                        1.1,
+                        0.2,
+                        0.2,
+                        0.79,
+                        1.07,
+                        1.32,
+                        1.39,
+                        1.63,
+                        0.96,
+                        0.44,
+                        1.19,
+                        0.68,
+                        0.09,
+                        -0.61,
+                        -1.58,
+                        -1.58,
+                        -1.58,
+                        -1.19,
+                        -0.72,
+                        -1.42,
+                        -1.77,
+                        -0.88,
+                        -0.18,
+                        0.24,
+                        1.1,
+                        0.82,
+                        0.57,
+                        0.1,
+                        0.41,
+                        1.27,
+                        1.27,
+                        0.98,
+                        0.67,
+                        -0.14,
+                        0.43,
+                        0.43,
+                        0.69,
+                        0.38,
+                        0.33,
+                        -0.56,
+                        -0.9,
+                        -0.31,
+                        0.0,
+                        -0.08,
+                        -0.42,
+                        -1.02,
+                        -0.21,
+                        -0.68,
+                        -0.68,
+                        -0.04,
+                        -0.68,
+                        -1.1,
+                        -1.06,
+                        -0.2,
+                        0.69,
+                        -0.12,
+                        -0.51,
+                        -0.51,
+                        -0.79,
+                        -0.43,
+                        -0.01,
+                        0.02,
+                        0.06,
+                        -0.83,
+                        -0.49,
+                        0.41,
+                        0.76,
+                        0.44,
+                        0.13,
+                        0.41,
+                        0.11,
+                        0.11,
+                        0.11,
+                        0.11,
+                        -0.86,
+                        -0.34,
+                        0.24,
+                        0.24,
+                        0.54,
+                        -0.16,
+                        -1.04,
+                        -1.04,
+                        -0.5,
+                        -0.39,
+                        -1.24,
+                        -1.24,
+                        -0.93,
+                        -1.52,
+                        -1.41,
+                        -1.17,
+                        -1.17,
+                        -2.17,
+                        -2.17,
+                        -2.21,
+                        -1.99,
+                        -2.3,
+                        -2.6,
+                        -2.71,
+                        -2.1,
+                        -1.51,
+                        -1.44,
+                        -0.63,
+                        0.0,
+                        -0.47,
+                        -0.12,
+                        0.73,
+                        1.43,
+                        1.43,
+                        1.73,
+                        1.73,
+                        1.78,
+                        1.53,
+                        1.78,
+                        2.02,
+                        1.48,
+                        0.89,
+                        0.89,
+                        0.0,
+                        0.64,
+                        -0.26,
+                        -0.6,
+                        -1.23,
+                        -1.87,
+                        -1.59,
+                        -1.7,
+                        -1.7,
+                        -1.7,
+                        -2.3,
+                        -1.67,
+                        -0.86,
+                        -0.78,
+                        -0.14,
+                        -0.42,
+                        -0.42,
+                        -0.69,
+                        -0.1,
+                        0.76,
+                        0.17,
+                        -0.64,
+                        -0.33,
+                        -0.07,
+                        0.48,
+                        1.18,
+                        0.93,
+                        0.69,
+                        0.18,
+                        1.03,
+                        1.62,
+                        2.09,
+                        2.12,
+                        1.16,
+                        1.42,
+                        1.67,
+                        1.62,
+                        1.23,
+                        1.19,
+                        1.19,
+                        0.38,
+                        0.3,
+                        0.3,
+                        -0.21,
+                        -0.8,
+                        -1.1,
+                        -0.47,
+                        -1.28,
+                        -1.87,
+                        -1.87,
+                        -1.82,
+                        -1.37,
+                        -0.82,
+                        -0.87,
+                        -0.01,
+                        -0.01,
+                        0.8,
+                        0.69,
+                        1.28,
+                        1.02,
+                        0.68,
+                        0.38,
+                        0.63,
+                        0.59,
+                        -0.11,
+                        -0.92,
+                        0.08,
+                        0.34,
+                        0.56,
+                        0.56,
+                        0.63,
+                        0.77,
+                        -0.04,
+                        0.07,
+                        0.28,
+                        -0.31,
+                        -0.31,
+                        -0.27,
+                        0.32,
+                        -0.34,
+                        -0.38,
+                        0.48,
+                        0.43,
+                        0.57,
+                        0.61,
+                        -0.24,
+                        -0.76,
+                        -1.34,
+                        -1.1,
+                        -1.07,
+                        -1.68,
+                        -1.63,
+                        -1.39,
+                        -1.14,
+                        -0.83,
+                        -1.18,
+                        -1.18,
+                        -1.18,
+                        -1.18,
+                        -1.42,
+                        -0.82,
+                        -0.52,
+                        -1.11,
+                        -0.82,
+                        -0.48,
+                        0.41,
+                        0.98,
+                        0.63,
+                        0.84,
+                        0.56,
+                        -0.38,
+                        0.48,
+                        0.19,
+                        -0.27,
+                        -0.86,
+                        -1.08,
+                        -0.27,
+                        -0.48,
+                        -0.54,
+                        0.09,
+                        -0.18,
+                        -0.19,
+                        0.78,
+                        1.07,
+                        0.82,
+                        0.82,
+                        1.42,
+                        2.07,
+                        1.79,
+                        1.51,
+                        1.21,
+                        1.02,
+                        1.03,
+                        1.54,
+                        1.04,
+                        0.44,
+                        0.37,
+                        0.27,
+                        -0.09,
+                        -0.09,
+                        -0.76,
+                        -0.77,
+                        -1.03,
+                        -1.34,
+                        -0.53,
+                        -1.0,
+                        -0.62,
+                        0.01,
+                        0.36,
+                        0.7,
+                        0.71,
+                        0.47,
+                        0.81,
+                        0.6,
+                        0.6,
+                        0.36,
+                        0.37,
+                        0.37,
+                        0.37,
+                        0.37,
+                        0.62
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Disordered binding sites",
+            "provenance_source": "Anchor2",
+            "type": "disorder_binding",
+            "feature_positions": [
+                {
+                    "beg_seq_id": 1,
+                    "values": [
+                        0.31,
+                        0.3,
+                        0.3,
+                        0.3,
+                        0.3,
+                        0.31,
+                        0.32,
+                        0.32,
+                        0.33,
+                        0.34,
+                        0.35,
+                        0.36,
+                        0.38,
+                        0.39,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.39,
+                        0.38,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.4,
+                        0.4,
+                        0.41,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.4,
+                        0.4,
+                        0.41,
+                        0.41,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.42,
+                        0.41,
+                        0.42,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.4,
+                        0.41,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.38,
+                        0.38,
+                        0.38,
+                        0.38,
+                        0.38,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.4,
+                        0.39,
+                        0.39,
+                        0.38,
+                        0.39,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.41,
+                        0.43,
+                        0.42,
+                        0.4,
+                        0.38,
+                        0.38,
+                        0.38,
+                        0.37,
+                        0.36,
+                        0.36,
+                        0.35,
+                        0.36,
+                        0.37,
+                        0.38,
+                        0.37,
+                        0.37,
+                        0.35,
+                        0.32,
+                        0.29,
+                        0.27,
+                        0.24,
+                        0.22,
+                        0.19,
+                        0.17,
+                        0.16,
+                        0.15,
+                        0.15,
+                        0.14,
+                        0.14,
+                        0.14,
+                        0.14,
+                        0.14,
+                        0.13,
+                        0.13,
+                        0.13,
+                        0.13,
+                        0.13,
+                        0.12,
+                        0.12,
+                        0.12,
+                        0.13,
+                        0.13,
+                        0.14,
+                        0.15,
+                        0.16,
+                        0.16,
+                        0.15,
+                        0.15,
+                        0.16,
+                        0.16,
+                        0.17,
+                        0.16,
+                        0.16,
+                        0.16,
+                        0.17,
+                        0.17,
+                        0.18,
+                        0.19,
+                        0.2,
+                        0.2,
+                        0.2,
+                        0.2,
+                        0.2,
+                        0.2,
+                        0.2,
+                        0.19,
+                        0.18,
+                        0.17,
+                        0.18,
+                        0.18,
+                        0.19,
+                        0.2,
+                        0.21,
+                        0.22,
+                        0.23,
+                        0.25,
+                        0.27,
+                        0.29,
+                        0.31,
+                        0.32,
+                        0.33,
+                        0.33,
+                        0.34,
+                        0.34,
+                        0.35,
+                        0.36,
+                        0.35,
+                        0.34,
+                        0.34,
+                        0.33,
+                        0.34,
+                        0.34,
+                        0.34,
+                        0.34,
+                        0.34,
+                        0.34,
+                        0.35,
+                        0.36,
+                        0.38,
+                        0.38,
+                        0.39,
+                        0.4,
+                        0.4,
+                        0.41,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.39,
+                        0.38,
+                        0.38,
+                        0.37,
+                        0.37,
+                        0.38,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.39,
+                        0.4,
+                        0.4,
+                        0.41,
+                        0.42,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.4,
+                        0.39,
+                        0.38,
+                        0.37,
+                        0.36,
+                        0.35,
+                        0.34,
+                        0.34,
+                        0.33,
+                        0.33,
+                        0.33,
+                        0.33,
+                        0.33,
+                        0.34,
+                        0.35,
+                        0.36,
+                        0.37,
+                        0.38,
+                        0.39,
+                        0.4,
+                        0.41,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.4,
+                        0.39,
+                        0.39,
+                        0.38,
+                        0.38,
+                        0.38,
+                        0.37,
+                        0.37,
+                        0.37,
+                        0.38,
+                        0.39,
+                        0.4,
+                        0.41,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.41,
+                        0.39,
+                        0.37,
+                        0.36,
+                        0.34,
+                        0.33,
+                        0.32,
+                        0.32,
+                        0.31,
+                        0.32,
+                        0.32,
+                        0.32,
+                        0.33,
+                        0.34,
+                        0.35,
+                        0.36,
+                        0.37,
+                        0.39,
+                        0.39,
+                        0.4,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.39,
+                        0.36,
+                        0.34,
+                        0.33,
+                        0.31,
+                        0.31,
+                        0.3,
+                        0.3,
+                        0.3,
+                        0.3,
+                        0.31,
+                        0.32,
+                        0.34,
+                        0.36,
+                        0.38,
+                        0.39,
+                        0.4,
+                        0.41,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.39,
+                        0.37,
+                        0.37,
+                        0.36,
+                        0.35,
+                        0.33,
+                        0.32,
+                        0.32,
+                        0.31,
+                        0.31,
+                        0.31,
+                        0.31,
+                        0.32,
+                        0.32,
+                        0.33,
+                        0.34,
+                        0.35,
+                        0.36,
+                        0.37,
+                        0.38,
+                        0.39,
+                        0.4,
+                        0.41,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.4,
+                        0.4,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.41,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.42,
+                        0.41,
+                        0.41,
+                        0.42,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.43,
+                        0.41,
+                        0.38,
+                        0.36,
+                        0.34,
+                        0.32,
+                        0.3,
+                        0.28,
+                        0.27,
+                        0.24,
+                        0.22,
+                        0.2,
+                        0.18,
+                        0.17,
+                        0.16,
+                        0.15,
+                        0.15,
+                        0.15,
+                        0.14,
+                        0.14,
+                        0.15,
+                        0.16,
+                        0.16,
+                        0.17,
+                        0.17
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Disordered regions",
+            "provenance_source": "IUPred2(short)",
+            "type": "disorder",
+            "feature_positions": [
+                {
+                    "beg_seq_id": 1,
+                    "values": [
+                        0.81,
+                        0.76,
+                        0.67,
+                        0.64,
+                        0.56,
+                        0.45,
+                        0.41,
+                        0.37,
+                        0.27,
+                        0.23,
+                        0.14,
+                        0.12,
+                        0.12,
+                        0.12,
+                        0.1,
+                        0.11,
+                        0.11,
+                        0.13,
+                        0.13,
+                        0.08,
+                        0.08,
+                        0.12,
+                        0.12,
+                        0.17,
+                        0.17,
+                        0.2,
+                        0.21,
+                        0.15,
+                        0.11,
+                        0.16,
+                        0.15,
+                        0.2,
+                        0.18,
+                        0.21,
+                        0.18,
+                        0.25,
+                        0.3,
+                        0.23,
+                        0.29,
+                        0.29,
+                        0.37,
+                        0.38,
+                        0.29,
+                        0.3,
+                        0.24,
+                        0.22,
+                        0.21,
+                        0.29,
+                        0.27,
+                        0.35,
+                        0.28,
+                        0.31,
+                        0.31,
+                        0.39,
+                        0.32,
+                        0.37,
+                        0.34,
+                        0.32,
+                        0.39,
+                        0.37,
+                        0.38,
+                        0.35,
+                        0.29,
+                        0.34,
+                        0.36,
+                        0.36,
+                        0.35,
+                        0.36,
+                        0.33,
+                        0.37,
+                        0.36,
+                        0.43,
+                        0.39,
+                        0.35,
+                        0.35,
+                        0.42,
+                        0.41,
+                        0.4,
+                        0.42,
+                        0.42,
+                        0.41,
+                        0.4,
+                        0.37,
+                        0.36,
+                        0.34,
+                        0.33,
+                        0.35,
+                        0.31,
+                        0.24,
+                        0.25,
+                        0.3,
+                        0.29,
+                        0.21,
+                        0.23,
+                        0.23,
+                        0.18,
+                        0.15,
+                        0.12,
+                        0.12,
+                        0.11,
+                        0.11,
+                        0.15,
+                        0.13,
+                        0.18,
+                        0.17,
+                        0.19,
+                        0.18,
+                        0.21,
+                        0.19,
+                        0.27,
+                        0.27,
+                        0.22,
+                        0.17,
+                        0.23,
+                        0.18,
+                        0.18,
+                        0.18,
+                        0.22,
+                        0.26,
+                        0.2,
+                        0.22,
+                        0.19,
+                        0.12,
+                        0.14,
+                        0.1,
+                        0.17,
+                        0.13,
+                        0.13,
+                        0.15,
+                        0.22,
+                        0.2,
+                        0.17,
+                        0.15,
+                        0.17,
+                        0.17,
+                        0.18,
+                        0.2,
+                        0.26,
+                        0.18,
+                        0.17,
+                        0.2,
+                        0.2,
+                        0.23,
+                        0.31,
+                        0.32,
+                        0.37,
+                        0.28,
+                        0.34,
+                        0.32,
+                        0.26,
+                        0.2,
+                        0.18,
+                        0.23,
+                        0.28,
+                        0.29,
+                        0.31,
+                        0.35,
+                        0.29,
+                        0.3,
+                        0.36,
+                        0.38,
+                        0.42,
+                        0.37,
+                        0.3,
+                        0.28,
+                        0.21,
+                        0.24,
+                        0.31,
+                        0.31,
+                        0.33,
+                        0.38,
+                        0.36,
+                        0.4,
+                        0.4,
+                        0.45,
+                        0.4,
+                        0.4,
+                        0.36,
+                        0.36,
+                        0.38,
+                        0.4,
+                        0.35,
+                        0.36,
+                        0.33,
+                        0.42,
+                        0.41,
+                        0.47,
+                        0.38,
+                        0.29,
+                        0.29,
+                        0.33,
+                        0.26,
+                        0.26,
+                        0.17,
+                        0.16,
+                        0.13,
+                        0.22,
+                        0.22,
+                        0.27,
+                        0.34,
+                        0.28,
+                        0.2,
+                        0.25,
+                        0.16,
+                        0.24,
+                        0.22,
+                        0.26,
+                        0.17,
+                        0.17,
+                        0.17,
+                        0.12,
+                        0.07,
+                        0.12,
+                        0.17,
+                        0.24,
+                        0.16,
+                        0.17,
+                        0.14,
+                        0.07,
+                        0.07,
+                        0.08,
+                        0.08,
+                        0.07,
+                        0.08,
+                        0.09,
+                        0.04,
+                        0.05,
+                        0.03,
+                        0.03,
+                        0.04,
+                        0.06,
+                        0.08,
+                        0.1,
+                        0.09,
+                        0.11,
+                        0.06,
+                        0.07,
+                        0.04,
+                        0.02,
+                        0.03,
+                        0.03,
+                        0.03,
+                        0.02,
+                        0.05,
+                        0.04,
+                        0.06,
+                        0.09,
+                        0.05,
+                        0.05,
+                        0.08,
+                        0.06,
+                        0.04,
+                        0.03,
+                        0.03,
+                        0.04,
+                        0.02,
+                        0.04,
+                        0.07,
+                        0.06,
+                        0.08,
+                        0.1,
+                        0.06,
+                        0.04,
+                        0.06,
+                        0.04,
+                        0.03,
+                        0.02,
+                        0.04,
+                        0.07,
+                        0.05,
+                        0.05,
+                        0.08,
+                        0.13,
+                        0.18,
+                        0.17,
+                        0.15,
+                        0.16,
+                        0.1,
+                        0.11,
+                        0.18,
+                        0.18,
+                        0.16,
+                        0.22,
+                        0.18,
+                        0.21,
+                        0.28,
+                        0.29,
+                        0.32,
+                        0.23,
+                        0.16,
+                        0.25,
+                        0.27,
+                        0.27,
+                        0.19,
+                        0.2,
+                        0.19,
+                        0.23,
+                        0.18,
+                        0.27,
+                        0.25,
+                        0.21,
+                        0.29,
+                        0.25,
+                        0.27,
+                        0.35,
+                        0.28,
+                        0.28,
+                        0.28,
+                        0.25,
+                        0.29,
+                        0.36,
+                        0.29,
+                        0.22,
+                        0.15,
+                        0.21,
+                        0.19,
+                        0.23,
+                        0.21,
+                        0.29,
+                        0.27,
+                        0.21,
+                        0.18,
+                        0.19,
+                        0.27,
+                        0.19,
+                        0.19,
+                        0.27,
+                        0.28,
+                        0.26,
+                        0.27,
+                        0.22,
+                        0.23,
+                        0.29,
+                        0.35,
+                        0.37,
+                        0.34,
+                        0.35,
+                        0.27,
+                        0.26,
+                        0.26,
+                        0.27,
+                        0.26,
+                        0.35,
+                        0.34,
+                        0.31,
+                        0.36,
+                        0.36,
+                        0.37,
+                        0.29,
+                        0.33,
+                        0.35,
+                        0.43,
+                        0.42,
+                        0.35,
+                        0.35,
+                        0.41,
+                        0.44,
+                        0.38,
+                        0.43,
+                        0.42,
+                        0.36,
+                        0.34,
+                        0.41,
+                        0.41,
+                        0.35,
+                        0.36,
+                        0.31,
+                        0.23,
+                        0.21,
+                        0.23,
+                        0.21,
+                        0.19,
+                        0.16,
+                        0.17,
+                        0.23,
+                        0.18,
+                        0.18,
+                        0.15,
+                        0.2,
+                        0.23,
+                        0.23,
+                        0.28,
+                        0.27,
+                        0.27,
+                        0.2,
+                        0.26,
+                        0.29,
+                        0.31,
+                        0.3,
+                        0.33,
+                        0.35,
+                        0.35,
+                        0.37,
+                        0.36,
+                        0.34,
+                        0.27,
+                        0.34,
+                        0.34,
+                        0.37,
+                        0.32,
+                        0.26,
+                        0.24,
+                        0.24,
+                        0.28,
+                        0.28,
+                        0.28,
+                        0.24,
+                        0.17,
+                        0.13,
+                        0.18,
+                        0.12,
+                        0.12,
+                        0.12,
+                        0.12,
+                        0.09,
+                        0.09,
+                        0.13,
+                        0.08,
+                        0.07,
+                        0.07,
+                        0.1,
+                        0.14,
+                        0.13,
+                        0.13,
+                        0.13,
+                        0.13,
+                        0.13,
+                        0.15,
+                        0.14,
+                        0.22,
+                        0.16,
+                        0.18,
+                        0.14,
+                        0.14,
+                        0.12,
+                        0.16,
+                        0.19,
+                        0.16,
+                        0.26,
+                        0.19,
+                        0.2,
+                        0.2,
+                        0.14,
+                        0.13,
+                        0.09,
+                        0.09,
+                        0.06,
+                        0.09,
+                        0.1,
+                        0.17,
+                        0.19,
+                        0.26,
+                        0.23,
+                        0.27,
+                        0.23,
+                        0.26,
+                        0.29,
+                        0.22,
+                        0.25,
+                        0.21,
+                        0.27,
+                        0.29,
+                        0.28,
+                        0.35,
+                        0.33,
+                        0.39,
+                        0.31,
+                        0.38,
+                        0.35,
+                        0.31,
+                        0.29,
+                        0.28,
+                        0.3,
+                        0.28,
+                        0.33,
+                        0.37,
+                        0.33,
+                        0.24,
+                        0.31,
+                        0.28,
+                        0.28,
+                        0.22,
+                        0.15,
+                        0.16,
+                        0.18,
+                        0.24,
+                        0.23,
+                        0.24,
+                        0.24,
+                        0.27,
+                        0.31,
+                        0.28,
+                        0.2,
+                        0.19,
+                        0.18,
+                        0.16,
+                        0.13,
+                        0.17,
+                        0.18,
+                        0.14,
+                        0.17,
+                        0.12,
+                        0.15,
+                        0.14,
+                        0.13,
+                        0.12,
+                        0.13,
+                        0.1,
+                        0.12,
+                        0.09,
+                        0.08,
+                        0.09,
+                        0.07,
+                        0.13,
+                        0.12,
+                        0.18,
+                        0.22,
+                        0.21,
+                        0.17,
+                        0.24,
+                        0.22,
+                        0.21,
+                        0.25,
+                        0.24,
+                        0.3,
+                        0.29,
+                        0.26,
+                        0.23,
+                        0.29,
+                        0.29,
+                        0.33,
+                        0.32,
+                        0.28,
+                        0.34,
+                        0.3,
+                        0.27,
+                        0.25,
+                        0.27,
+                        0.36,
+                        0.44,
+                        0.47,
+                        0.57,
+                        0.63,
+                        0.69,
+                        0.77,
+                        0.82,
+                        0.86
+                    ]
+                }
+            ]
+        }
+    ],
+    "rcsb_polymer_entity_feature_summary": [
+        {
+            "count": 1,
+            "coverage": 0.91956,
+            "type": "Pfam"
+        }
+    ],
+    "rcsb_polymer_entity_name_com": [
+        {
+            "name": "60 kDa chaperonin, Protein Cpn60, groEL protein, AMS"
+        }
+    ],
+    "rcsb_related_target_references": [
+        {
+            "related_resource_name": "ChEMBL",
+            "related_resource_version": "35",
+            "related_target_id": "CHEMBL4106139",
+            "target_taxonomy_id": 562,
+            "aligned_target": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 546,
+                    "target_beg_seq_id": 2
+                }
+            ]
+        },
+        {
+            "related_resource_name": "ChEMBL",
+            "related_resource_version": "35",
+            "related_target_id": "CHEMBL4296299",
+            "target_taxonomy_id": 83333,
+            "aligned_target": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 546,
+                    "target_beg_seq_id": 2
+                }
+            ]
+        }
+    ],
+    "rcsb_target_cofactors": [
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "NHKUKSTVJZJQQE-UHFFFAOYSA-N",
+            "cofactor_smiles": "O=c1[nH]nc2cc(O)c3ccccc3n12",
+            "cofactor_resource_id": "CHEMBL3115923",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "HTAXJAXYMIQYCT-UHFFFAOYSA-N",
+            "cofactor_smiles": "O=C(Nc1ccc(Sc2nc3ccccc3s2)c(Cl)c1)c1cc(Br)cc(Br)c1O",
+            "cofactor_resource_id": "CHEMBL1632145",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "IIVQHODXXDRAKM-UHFFFAOYSA-N",
+            "cofactor_smiles": "CNC(=O)Nc1ccc2nc(-c3ccco3)c(-c3ccco3)nc2c1",
+            "cofactor_resource_id": "CHEMBL1713063",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "JOZNTJPBSFTJGV-UHFFFAOYSA-N",
+            "cofactor_smiles": "Nc1ccc(Nc2nc(-c3ccc(O)c(O)c3)cs2)cc1",
+            "cofactor_resource_id": "CHEMBL3112623",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "CBGWCLUHHSTLLQ-UHFFFAOYSA-N",
+            "cofactor_smiles": "Cn1c(=O)c(C(=O)Nc2ccncc2)c(O)c2ccccc21",
+            "cofactor_resource_id": "CHEMBL3115919",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "YFJDSQQSNYMVOP-MDWZMJQESA-N",
+            "cofactor_smiles": "COC(=O)c1ccc(-c2ccc(/C=C3/SC(=S)NC3=O)o2)cc1",
+            "cofactor_resource_id": "CHEMBL3115920",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "LPQZIJMSKXXKMU-UHFFFAOYSA-N",
+            "cofactor_smiles": "O=c1c([N+](=O)[O-])c(Cl)c2ccccc2n1Cc1ccccc1",
+            "cofactor_resource_id": "CHEMBL3115921",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "KXEFXSZSQWFQPU-UHFFFAOYSA-N",
+            "cofactor_smiles": "O=C(Nc1ccc2nc(-c3ccco3)c(-c3ccco3)nc2c1)N1CCCC1",
+            "cofactor_resource_id": "CHEMBL1557710",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "CXQWHHBXWSSEMB-MDZDMXLPSA-N",
+            "cofactor_smiles": "O=C(/C=C/c1ccco1)c1ccc(NC(=O)c2cccs2)cc1",
+            "cofactor_resource_id": "CHEMBL3115924",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "JCKIKRVDPZFUHY-UHFFFAOYSA-N",
+            "cofactor_smiles": "O=C(NCCO)Nc1ccc2nc(-c3ccco3)c(-c3ccco3)nc2c1",
+            "cofactor_resource_id": "CHEMBL1411862",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4106139"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "NETZHAKZCGBWSS-CEDHKZHLSA-N",
+            "cofactor_smiles": "Oc1ccc2c3c1O[C@H]1[C@@H](O)CC[C@@]4(O)[C@@H](C2)N(CC2CCC2)CC[C@]314",
+            "cofactor_name": "NALBUPHINE",
+            "cofactor_resource_id": "CHEMBL895",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4296299"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "NDAUXUAQIAJITI-UHFFFAOYSA-N",
+            "cofactor_smiles": "CC(C)(C)NCC(O)c1ccc(O)c(CO)c1",
+            "cofactor_name": "ALBUTEROL",
+            "cofactor_resource_id": "CHEMBL714",
+            "mechanism_of_action": "Beta-2 adrenergic receptor agonist",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4296299"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "HTQMVQVXFRQIKW-UHFFFAOYSA-N",
+            "cofactor_smiles": "CCOc1nc2cccc(C(=O)O)c2n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",
+            "cofactor_name": "CANDESARTAN",
+            "cofactor_resource_id": "CHEMBL1016",
+            "mechanism_of_action": "Type-1 angiotensin II receptor antagonist",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4296299"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "ULGZDMOVFRHVEP-RWJQBGPGSA-N",
+            "cofactor_smiles": "CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(O)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O",
+            "cofactor_chem_comp_id": "ERY",
+            "cofactor_name": "ERYTHROMYCIN",
+            "cofactor_resource_id": "CHEMBL532",
+            "mechanism_of_action": "Bacterial 70S ribosome inhibitor",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4296299"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "RHVPEFQDYMMNSY-UHFFFAOYSA-N",
+            "cofactor_smiles": "CC1=NCCc2c1[nH]c1cc(O)ccc21",
+            "cofactor_name": "HARMALOL",
+            "cofactor_resource_id": "CHEMBL129177",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4296299"
+        },
+        {
+            "binding_assay_value": 2.6,
+            "binding_assay_value_type": "pIC50",
+            "cofactor_in_ch_ikey": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+            "cofactor_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C",
+            "cofactor_chem_comp_id": "RBF",
+            "cofactor_name": "RIBOFLAVIN",
+            "cofactor_resource_id": "CHEMBL1534",
+            "neighbor_flag": "N",
+            "resource_name": "ChEMBL",
+            "resource_version": "35",
+            "target_resource_id": "CHEMBL4296299"
+        }
+    ],
+    "rcsb_id": "1KP8_1",
+    "rcsb_polymer_entity_group_membership": [
+        {
+            "group_id": "P0A6F5",
+            "aggregation_method": "matching_uniprot_accession",
+            "aligned_regions": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 547,
+                    "ref_beg_seq_id": 2
+                }
+            ]
+        },
+        {
+            "group_id": "430_90",
+            "aggregation_method": "sequence_identity",
+            "similarity_cutoff": 90.0,
+            "aligned_regions": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 547,
+                    "ref_beg_seq_id": 2
+                }
+            ]
+        },
+        {
+            "group_id": "218195_100",
+            "aggregation_method": "sequence_identity",
+            "similarity_cutoff": 100.0,
+            "aligned_regions": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 547,
+                    "ref_beg_seq_id": 1
+                }
+            ]
+        },
+        {
+            "group_id": "46_50",
+            "aggregation_method": "sequence_identity",
+            "similarity_cutoff": 50.0,
+            "aligned_regions": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 10,
+                    "ref_beg_seq_id": 129
+                },
+                {
+                    "entity_beg_seq_id": 11,
+                    "length": 30,
+                    "ref_beg_seq_id": 141
+                },
+                {
+                    "entity_beg_seq_id": 41,
+                    "length": 86,
+                    "ref_beg_seq_id": 172
+                },
+                {
+                    "entity_beg_seq_id": 127,
+                    "length": 4,
+                    "ref_beg_seq_id": 269
+                },
+                {
+                    "entity_beg_seq_id": 131,
+                    "length": 10,
+                    "ref_beg_seq_id": 274
+                },
+                {
+                    "entity_beg_seq_id": 141,
+                    "length": 29,
+                    "ref_beg_seq_id": 287
+                },
+                {
+                    "entity_beg_seq_id": 170,
+                    "length": 1,
+                    "ref_beg_seq_id": 321
+                },
+                {
+                    "entity_beg_seq_id": 171,
+                    "length": 5,
+                    "ref_beg_seq_id": 323
+                },
+                {
+                    "entity_beg_seq_id": 176,
+                    "length": 16,
+                    "ref_beg_seq_id": 331
+                },
+                {
+                    "entity_beg_seq_id": 192,
+                    "length": 38,
+                    "ref_beg_seq_id": 349
+                },
+                {
+                    "entity_beg_seq_id": 230,
+                    "length": 4,
+                    "ref_beg_seq_id": 388
+                },
+                {
+                    "entity_beg_seq_id": 234,
+                    "length": 7,
+                    "ref_beg_seq_id": 393
+                },
+                {
+                    "entity_beg_seq_id": 241,
+                    "length": 2,
+                    "ref_beg_seq_id": 401
+                },
+                {
+                    "entity_beg_seq_id": 243,
+                    "length": 53,
+                    "ref_beg_seq_id": 406
+                },
+                {
+                    "entity_beg_seq_id": 296,
+                    "length": 3,
+                    "ref_beg_seq_id": 462
+                },
+                {
+                    "entity_beg_seq_id": 299,
+                    "length": 4,
+                    "ref_beg_seq_id": 480
+                },
+                {
+                    "entity_beg_seq_id": 303,
+                    "length": 8,
+                    "ref_beg_seq_id": 485
+                },
+                {
+                    "entity_beg_seq_id": 311,
+                    "length": 2,
+                    "ref_beg_seq_id": 495
+                },
+                {
+                    "entity_beg_seq_id": 313,
+                    "length": 25,
+                    "ref_beg_seq_id": 498
+                },
+                {
+                    "entity_beg_seq_id": 338,
+                    "length": 17,
+                    "ref_beg_seq_id": 525
+                },
+                {
+                    "entity_beg_seq_id": 355,
+                    "length": 36,
+                    "ref_beg_seq_id": 543
+                },
+                {
+                    "entity_beg_seq_id": 391,
+                    "length": 13,
+                    "ref_beg_seq_id": 582
+                },
+                {
+                    "entity_beg_seq_id": 404,
+                    "length": 22,
+                    "ref_beg_seq_id": 607
+                },
+                {
+                    "entity_beg_seq_id": 426,
+                    "length": 3,
+                    "ref_beg_seq_id": 631
+                },
+                {
+                    "entity_beg_seq_id": 429,
+                    "length": 31,
+                    "ref_beg_seq_id": 640
+                },
+                {
+                    "entity_beg_seq_id": 460,
+                    "length": 12,
+                    "ref_beg_seq_id": 672
+                },
+                {
+                    "entity_beg_seq_id": 472,
+                    "length": 15,
+                    "ref_beg_seq_id": 689
+                },
+                {
+                    "entity_beg_seq_id": 487,
+                    "length": 7,
+                    "ref_beg_seq_id": 705
+                },
+                {
+                    "entity_beg_seq_id": 494,
+                    "length": 39,
+                    "ref_beg_seq_id": 717
+                },
+                {
+                    "entity_beg_seq_id": 533,
+                    "length": 5,
+                    "ref_beg_seq_id": 822
+                },
+                {
+                    "entity_beg_seq_id": 538,
+                    "length": 10,
+                    "ref_beg_seq_id": 839
+                }
+            ]
+        },
+        {
+            "group_id": "438_95",
+            "aggregation_method": "sequence_identity",
+            "similarity_cutoff": 95.0,
+            "aligned_regions": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 547,
+                    "ref_beg_seq_id": 2
+                }
+            ]
+        },
+        {
+            "group_id": "151_70",
+            "aggregation_method": "sequence_identity",
+            "similarity_cutoff": 70.0,
+            "aligned_regions": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 170,
+                    "ref_beg_seq_id": 2
+                },
+                {
+                    "entity_beg_seq_id": 171,
+                    "length": 125,
+                    "ref_beg_seq_id": 173
+                },
+                {
+                    "entity_beg_seq_id": 296,
+                    "length": 131,
+                    "ref_beg_seq_id": 301
+                },
+                {
+                    "entity_beg_seq_id": 427,
+                    "length": 47,
+                    "ref_beg_seq_id": 434
+                },
+                {
+                    "entity_beg_seq_id": 474,
+                    "length": 56,
+                    "ref_beg_seq_id": 482
+                },
+                {
+                    "entity_beg_seq_id": 530,
+                    "length": 8,
+                    "ref_beg_seq_id": 539
+                },
+                {
+                    "entity_beg_seq_id": 538,
+                    "length": 10,
+                    "ref_beg_seq_id": 552
+                }
+            ]
+        },
+        {
+            "group_id": "81_30",
+            "aggregation_method": "sequence_identity",
+            "similarity_cutoff": 30.0,
+            "aligned_regions": [
+                {
+                    "entity_beg_seq_id": 1,
+                    "length": 10,
+                    "ref_beg_seq_id": 130
+                },
+                {
+                    "entity_beg_seq_id": 11,
+                    "length": 30,
+                    "ref_beg_seq_id": 142
+                },
+                {
+                    "entity_beg_seq_id": 41,
+                    "length": 5,
+                    "ref_beg_seq_id": 173
+                },
+                {
+                    "entity_beg_seq_id": 46,
+                    "length": 35,
+                    "ref_beg_seq_id": 179
+                },
+                {
+                    "entity_beg_seq_id": 81,
+                    "length": 30,
+                    "ref_beg_seq_id": 217
+                },
+                {
+                    "entity_beg_seq_id": 111,
+                    "length": 16,
+                    "ref_beg_seq_id": 248
+                },
+                {
+                    "entity_beg_seq_id": 127,
+                    "length": 4,
+                    "ref_beg_seq_id": 275
+                },
+                {
+                    "entity_beg_seq_id": 131,
+                    "length": 8,
+                    "ref_beg_seq_id": 280
+                },
+                {
+                    "entity_beg_seq_id": 139,
+                    "length": 2,
+                    "ref_beg_seq_id": 291
+                },
+                {
+                    "entity_beg_seq_id": 141,
+                    "length": 27,
+                    "ref_beg_seq_id": 294
+                },
+                {
+                    "entity_beg_seq_id": 168,
+                    "length": 2,
+                    "ref_beg_seq_id": 322
+                },
+                {
+                    "entity_beg_seq_id": 170,
+                    "length": 1,
+                    "ref_beg_seq_id": 329
+                },
+                {
+                    "entity_beg_seq_id": 171,
+                    "length": 5,
+                    "ref_beg_seq_id": 331
+                },
+                {
+                    "entity_beg_seq_id": 176,
+                    "length": 7,
+                    "ref_beg_seq_id": 339
+                },
+                {
+                    "entity_beg_seq_id": 183,
+                    "length": 9,
+                    "ref_beg_seq_id": 347
+                },
+                {
+                    "entity_beg_seq_id": 192,
+                    "length": 39,
+                    "ref_beg_seq_id": 358
+                },
+                {
+                    "entity_beg_seq_id": 231,
+                    "length": 4,
+                    "ref_beg_seq_id": 398
+                },
+                {
+                    "entity_beg_seq_id": 235,
+                    "length": 8,
+                    "ref_beg_seq_id": 403
+                },
+                {
+                    "entity_beg_seq_id": 243,
+                    "length": 16,
+                    "ref_beg_seq_id": 413
+                },
+                {
+                    "entity_beg_seq_id": 259,
+                    "length": 35,
+                    "ref_beg_seq_id": 454
+                },
+                {
+                    "entity_beg_seq_id": 294,
+                    "length": 2,
+                    "ref_beg_seq_id": 501
+                },
+                {
+                    "entity_beg_seq_id": 296,
+                    "length": 3,
+                    "ref_beg_seq_id": 506
+                },
+                {
+                    "entity_beg_seq_id": 299,
+                    "length": 1,
+                    "ref_beg_seq_id": 524
+                },
+                {
+                    "entity_beg_seq_id": 300,
+                    "length": 4,
+                    "ref_beg_seq_id": 526
+                },
+                {
+                    "entity_beg_seq_id": 304,
+                    "length": 5,
+                    "ref_beg_seq_id": 531
+                },
+                {
+                    "entity_beg_seq_id": 309,
+                    "length": 4,
+                    "ref_beg_seq_id": 538
+                },
+                {
+                    "entity_beg_seq_id": 313,
+                    "length": 21,
+                    "ref_beg_seq_id": 543
+                },
+                {
+                    "entity_beg_seq_id": 334,
+                    "length": 1,
+                    "ref_beg_seq_id": 565
+                },
+                {
+                    "entity_beg_seq_id": 335,
+                    "length": 3,
+                    "ref_beg_seq_id": 568
+                },
+                {
+                    "entity_beg_seq_id": 338,
+                    "length": 8,
+                    "ref_beg_seq_id": 574
+                },
+                {
+                    "entity_beg_seq_id": 346,
+                    "length": 5,
+                    "ref_beg_seq_id": 609
+                },
+                {
+                    "entity_beg_seq_id": 351,
+                    "length": 3,
+                    "ref_beg_seq_id": 625
+                },
+                {
+                    "entity_beg_seq_id": 354,
+                    "length": 26,
+                    "ref_beg_seq_id": 629
+                },
+                {
+                    "entity_beg_seq_id": 380,
+                    "length": 11,
+                    "ref_beg_seq_id": 660
+                },
+                {
+                    "entity_beg_seq_id": 391,
+                    "length": 13,
+                    "ref_beg_seq_id": 674
+                },
+                {
+                    "entity_beg_seq_id": 404,
+                    "length": 16,
+                    "ref_beg_seq_id": 699
+                },
+                {
+                    "entity_beg_seq_id": 420,
+                    "length": 5,
+                    "ref_beg_seq_id": 716
+                },
+                {
+                    "entity_beg_seq_id": 425,
+                    "length": 4,
+                    "ref_beg_seq_id": 723
+                },
+                {
+                    "entity_beg_seq_id": 429,
+                    "length": 31,
+                    "ref_beg_seq_id": 738
+                },
+                {
+                    "entity_beg_seq_id": 460,
+                    "length": 11,
+                    "ref_beg_seq_id": 770
+                },
+                {
+                    "entity_beg_seq_id": 471,
+                    "length": 1,
+                    "ref_beg_seq_id": 783
+                },
+                {
+                    "entity_beg_seq_id": 472,
+                    "length": 2,
+                    "ref_beg_seq_id": 786
+                },
+                {
+                    "entity_beg_seq_id": 474,
+                    "length": 13,
+                    "ref_beg_seq_id": 789
+                },
+                {
+                    "entity_beg_seq_id": 487,
+                    "length": 21,
+                    "ref_beg_seq_id": 803
+                },
+                {
+                    "entity_beg_seq_id": 508,
+                    "length": 9,
+                    "ref_beg_seq_id": 828
+                },
+                {
+                    "entity_beg_seq_id": 517,
+                    "length": 19,
+                    "ref_beg_seq_id": 845
+                },
+                {
+                    "entity_beg_seq_id": 536,
+                    "length": 1,
+                    "ref_beg_seq_id": 893
+                },
+                {
+                    "entity_beg_seq_id": 537,
+                    "length": 6,
+                    "ref_beg_seq_id": 900
+                },
+                {
+                    "entity_beg_seq_id": 543,
+                    "length": 5,
+                    "ref_beg_seq_id": 910
+                }
+            ]
+        }
+    ],
+    "rcsb_genomic_lineage": [
+        {
+            "id": "511145",
+            "name": "Escherichia coli str. K-12 substr. MG1655",
+            "depth": 0
+        },
+        {
+            "id": "621",
+            "name": "Shigella boydii",
+            "depth": 0
+        },
+        {
+            "id": "622",
+            "name": "Shigella dysenteriae",
+            "depth": 0
+        },
+        {
+            "id": "624",
+            "name": "Shigella sonnei",
+            "depth": 0
+        },
+        {
+            "id": "622:chaperonin_groel",
+            "name": "chaperonin GroEL",
+            "depth": 1
+        },
+        {
+            "id": "511145:chaperonin_groel",
+            "name": "chaperonin GroEL",
+            "depth": 1
+        },
+        {
+            "id": "621:chaperonin_groel",
+            "name": "chaperonin GroEL",
+            "depth": 1
+        },
+        {
+            "id": "624:chaperonin_groel",
+            "name": "chaperonin GroEL",
+            "depth": 1
+        }
+    ],
+    "rcsb_latest_revision": {
+        "major_revision": 1,
+        "minor_revision": 5
+    }
+}

@@ -14,6 +14,4 @@ there are 3 protein motion databases we need to merge:
 1. Dyndom non-redundant database
 2. Dyndom ligon-induced motions database
 3. PSCDB (motion database, might not need, also in Dynom)
-
-
 """
