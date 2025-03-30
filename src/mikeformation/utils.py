@@ -61,6 +61,9 @@ class UrlFile:
     def exists(self) -> bool:
         return self.path.exists()
 
+    def make(self) -> Any:
+        raise NotImplementedError()
+
     def save(self) -> None:
         raise NotImplementedError()
 
@@ -77,16 +80,20 @@ class ApiFile(UrlFile):
     def path(self) -> Path:
         return self.base_path.joinpath("json").joinpath(f"{self.name}.json")
 
-    def load(self) -> dict:
-        with open(self.path) as f:
-            return json.load(f)
+    def make(self) -> Any:
+        raise NotImplementedError()
 
     def save(self) -> None:
-        r = requests.get(self.url, verify=False)
-        data = r.json
+        logger.info(f"Saving file {self.name}")
+        data = self.make()
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with open(self.path, "w") as f:
             json.dump(data, f)
+
+    def load(self) -> dict:
+        logger.info(f"Loading file {self.name}")
+        with open(self.path) as f:
+            return json.load(f)
 
 
 class HtmlFile(UrlFile):
@@ -103,14 +110,19 @@ class HtmlFile(UrlFile):
     def path(self) -> Path:
         return self.base_path.joinpath("html").joinpath(f"{self.name}.html")
 
-    def save(self) -> None:
+    def make(self) -> str:
         r = requests.get(self.url, verify=False)
-        data = r.text
+        return r.text
+
+    def save(self) -> None:
+        logger.info(f"Saving file {self.name}")
+        data = self.make()
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with open(self.path, "w") as f:
             f.write(data)
 
     def load(self) -> BeautifulSoup:
+        logger.info(f"Loading file {self.name}")
         with open(self.path) as f:
             return BeautifulSoup(f.read(), features="html.parser")
 
@@ -120,8 +132,16 @@ class Transform:
     name: str
     schema: StructType
 
-    def __init__(self, spark: SparkSession, file_lookup: dict = dict()):
+    def __init__(
+            self,
+            spark: SparkSession,
+            catalog_name: str,
+            schema_name: str,
+            file_lookup: dict = dict(),
+        ):
         self.spark = spark
+        self.catalog_name = catalog_name
+        self.schema_name = schema_name
         self.file_lookup = file_lookup
 
         if self.name is None:
@@ -129,5 +149,27 @@ class Transform:
         if self.schema is None:
             raise NotImplementedError("schema is required")
 
-    def df(self) -> DataFrame:
+    def make(self) -> DataFrame:
         raise NotImplementedError()
+
+    @property
+    def table_id(self) -> str:
+        return f"{self.catalog_name}.{self.schema_name}.{self.name}"
+
+    @property
+    def exists(self) -> bool:
+        try:
+            for t in self.spark.catalog.listTables(dbName=self.schema_name, pattern=self.name):
+                if t.name == self.name:
+                    return True
+        except:
+            return False
+
+    def save(self) -> None:
+        logger.info(f"Saving table {self.table_id}")
+        df = self.make()
+        df.write.saveAsTable(self.table_id, format="parquet", mode="overwrite")
+
+    def load(self) -> BeautifulSoup:
+        logger.info(f"Loading table {self.table_id}")
+        self.spark.read.table(self.table_id)

@@ -34,7 +34,7 @@ class PscProtein(Transform):
     ])
     # fmt: on
 
-    def df(self) -> DataFrame:
+    def make(self) -> DataFrame:
         html_parser = self.file_lookup["psc_protein"].load()
 
         table = html_parser.find_all("table")[0]

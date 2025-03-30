@@ -29,7 +29,7 @@ class DyndomProtein(Transform):
         ]
     )
 
-    def df(self) -> DataFrame:
+    def make(self) -> DataFrame:
         html_parser = self.file_lookup["dyndom_protein"].load()
 
         table = html_parser.find_all("table")[1].find_all("table")[0]
