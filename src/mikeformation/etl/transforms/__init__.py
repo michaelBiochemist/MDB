@@ -1,5 +1,10 @@
 import os
-from mikeformation.utils import Transform, get_subclasses, check_duplicate_names_in_class_list
+
+from mikeformation.utils import (
+    Transform,
+    check_duplicate_names_in_class_list,
+    get_subclasses,
+)
 
 transforms: list[Transform] = check_duplicate_names_in_class_list(
     get_subclasses(

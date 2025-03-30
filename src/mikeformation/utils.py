@@ -1,9 +1,10 @@
-import os
+import importlib
+import re
+import inspect
 import json
 import logging
+import os
 import pkgutil
-import importlib
-import inspect
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -36,7 +37,8 @@ def get_spark(app_name: str = "mikeformation") -> SparkSession:
 class Transform:
     name: str
 
-    def __init__(self):
+    def __init__(self, source: "Source"):
+        self.source = source
 
         if self.name is None:
             raise NotImplementedError("name is required")
@@ -55,8 +57,31 @@ class Transform:
         raise NotImplementedError()
 
     @classmethod
-    def depends_on(self) -> list[str]:
-        return []
+    def __code__(cls, recursive: bool = False) -> str:
+        """
+        Returns a string of the code that generates the current class.
+        If recursive=True, also include code of all parent classes down
+        the MRO (method resolution order).
+        """
+        if recursive:
+            return "\n\n".join(
+                [
+                    inspect.getsource(m)
+                    for m in inspect.getmro(cls)
+                    if not m.__name__ == "object"
+                ]
+            )
+        return inspect.getsource(cls)
+
+    @classmethod
+    def depends_on(cls, recursive: bool = False) -> list[str]:
+        depencencies: set[str] = set()
+        code = cls.__code__(recursive)
+        refs = re.findall(r"self[\n\s\t]*?\.source[\n\s\t]*?\.load\((.*?)\)")
+        for ref in refs:
+            ref_stripped = ref.strip("\"' ")  # The space is needed
+            depencencies.add(ref_stripped)
+        return sorted(list(depencencies))
 
 
 class HtmlFile(Transform):
@@ -222,3 +247,10 @@ def check_duplicate_names_in_class_list(class_list: Iterable):
             )
 
 class Source:
+    def __init__(self, source_map: dict[str, Transform]):
+        self.source_map = source_map
+
+    def load(self, obj) -> Any:
+        if obj not in self.source_map:
+            raise FileNotFoundError(f"Object {obj} doesn't exist in the repo!")
+        return self.source_map[obj].load()

@@ -13,13 +13,15 @@ class CoreEntryJson(JsonFile):
     def make(self) -> dict:
         psc_protein = self.spark.read.table("local.mike.psc_protein")
         psc_protein.createOrReplaceTempView("df_psc_protein")
-        df_pdb_codes = self.spark.sql("""
+        df_pdb_codes = self.spark.sql(
+            """
             SELECT DISTINCT pdb_code FROM (
                 SELECT free_form_pdbid AS pdb_code FROM df_psc_protein
                 UNION ALL
                 SELECT bound_form_pdbid AS pdb_code FROM df_psc_protein
             )
-        """)
+        """
+        )
         pdb_codes = [row.pdb_code for row in df_pdb_codes.collect()]
         results = list()
         for pdb_code in pdb_codes:
