@@ -26,6 +26,7 @@ class DyndomProteinToMovement(SparkDataFrame):
             StructField(name="family_id", dataType=StringType()),
             StructField(name="family_url", dataType=StringType()),
             StructField(name="movement_url", dataType=StringType()),
+            StructField(name="ddid", dataType=StringType()),
         ]
     )
 
@@ -72,8 +73,20 @@ class DyndomProteinToMovement(SparkDataFrame):
                     values.append(family_id)
                     values.append(None if not family_url else family_url[0].get("href"))
                 elif td_i == 3:
-                    movement_url = td.find_all("a")
-                    values.append(None if not movement_url else movement_url[0].get("href"))
+                    movement_urls = td.find_all("a")
+                    if movement_urls:
+                        movement_url = movement_urls[0].get("href")
+                        values.append(movement_url)
+
+                        params = movement_url.split("?")[1].split("&")
+                        ddid = [p for p in params if p.startswith("ddid=")]
+                        if ddid:
+                            values.append(ddid[0].split("=")[1])
+                        else:
+                            values.append(None)
+                    else:
+                        values.append(None)
+                        values.append(None)
             data.append(values)
 
         return self.spark.createDataFrame(data=data, schema=self.schema)
