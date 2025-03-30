@@ -18,5 +18,5 @@ def main(args: argparse.Namespace) -> None:
         table_name = inspect.signature(transform).parameters["transform_config"].default.name
         table_id = f"{catalog_name}.{schema_name}.{table_name}"
         df = transform(spark=spark)
-        logger.info(f"Writing table")
+        logger.info(f"Writing {table_id=}")
         df.write.saveAsTable(table_id, format="parquet", mode="overwrite")

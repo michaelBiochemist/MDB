@@ -4,8 +4,9 @@ import logging
 
 from mikeformation import transform
 
+
 def configure_logging(loglevel: int | None = None) -> None:
-    logger = logging.getLogger("intent_score")
+    logger = logging.getLogger("mikeformation")
     logger.setLevel(loglevel if loglevel else logging.WARNING)
 
     if not logger.hasHandlers():
@@ -49,7 +50,6 @@ def parse_args(args: list[str]) -> argparse.Namespace:
 def main(args: list[str]) -> None:
     args = parse_args(args)
     configure_logging(args.loglevel)
-    logger = logging.getLogger("mikeformation")
 
     args.func(args)
 
