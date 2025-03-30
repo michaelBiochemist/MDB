@@ -11,7 +11,7 @@ class CoreEntryJson(JsonFile):
     name = "core_entry_json"
 
     def make(self) -> dict:
-        psc_protein = self.spark.read.table("local.mike.psc_protein")
+        psc_protein = self.source.load("psc_protein")
         psc_protein.createOrReplaceTempView("df_psc_protein")
         df_pdb_codes = self.spark.sql(
             """

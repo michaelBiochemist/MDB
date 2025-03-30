@@ -36,7 +36,8 @@ class PscProtein(SparkDataFrame):
     # fmt: on
 
     def make(self) -> DataFrame:
-        html_parser = BeautifulSoup(self.file_lookup["psc_protein_html"].load(), features="html.parser")
+        html = self.source.load("psc_protein_html")
+        html_parser = BeautifulSoup(html, features="html.parser")
 
         table = html_parser.find_all("table")[0]
         rows = list()

@@ -31,7 +31,8 @@ class DyndomProtein(SparkDataFrame):
     )
 
     def make(self) -> DataFrame:
-        html_parser = BeautifulSoup(self.file_lookup["dyndom_protein_html"].load(), features="html.parser")
+        html = self.source.load("dyndom_protein_html")
+        html_parser = BeautifulSoup(html, features="html.parser")
 
         table = html_parser.find_all("table")[1].find_all("table")[0]
         data = list()

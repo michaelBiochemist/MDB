@@ -4,33 +4,42 @@ from pathlib import Path
 import graphlib
 
 from mikeformation.etl.transforms import transforms
-from mikeformation.utils import HtmlFile, JsonFile, SparkDataFrame, get_spark, Source
+from mikeformation.utils import HtmlFile, JsonFile, SparkDataFrame, get_spark, Source, Transform
 
 logger = logging.getLogger(__name__)
 
 
 def runner(args: argparse.Namespace) -> None:
     spark = get_spark()
+
     transform_lookup = {t.name: t for t in transforms}
-    source = Source(transform_lookup)
-    graph = {t.name: t.depends_on() for t in transforms}
-    ts = graphlib.TopologicalSorter(graph)
-    for transform_name in ts.static_order():
+    instantiated_transform_lookup = dict()
+    dependency_lookup = {t.name: t.depends_on() for t in transforms}
+    topological_sorter = graphlib.TopologicalSorter(dependency_lookup)
+
+    for transform_name in topological_sorter.static_order():
+        logger.info("-" * 10 + f"Running {transform_name}...")
         transform = transform_lookup[transform_name]
-        if isinstance(transform, SparkDataFrame):
-            t: SparkDataFrame = transform(
-                source=source,
+        source_map = dict()
+        for dependency in dependency_lookup[transform_name]:
+            source_map[dependency] = instantiated_transform_lookup[dependency]
+
+        if issubclass(transform, SparkDataFrame):
+            instantiated_transform: SparkDataFrame = transform(
                 spark=spark,
+                source=Source(source_map),
                 catalog_name="local",
                 schema_name="mike",
             )
-        elif isinstance(transform, (HtmlFile, JsonFile)):
-            t: HtmlFile | JsonFile = transform(
-                source=source,
-                base_path=Path("data")
+        elif issubclass(transform, (HtmlFile, JsonFile)):
+            instantiated_transform: HtmlFile | JsonFile = transform(
+                spark=spark,
+                source=Source(source_map),
+                base_path=Path("data"),
             )
+        instantiated_transform_lookup[transform_name] = instantiated_transform
 
-        if t.exists:
-            logger.info(f"{t.table_id} already exists!")
+        if instantiated_transform.exists:
+            logger.info(f"{instantiated_transform.name} already exists!")
         else:
-            t.save()
+            instantiated_transform.save()

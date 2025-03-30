@@ -30,7 +30,8 @@ class DyndomProteinToMovement(SparkDataFrame):
     )
 
     def make(self) -> DataFrame:
-        html_parser = BeautifulSoup(self.file_lookup["dyndom_protein_to_movement_html"].load(), features="html.parser")
+        html = self.source.load("dyndom_protein_to_movement_html")
+        html_parser = BeautifulSoup(html, features="html.parser")
 
         table = html_parser.find_all("table")[1]
         data = list()
