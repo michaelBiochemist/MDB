@@ -1,7 +1,7 @@
-import logging
 import json
+import logging
 from pathlib import Path
-from typing import Any, Literal
+from typing import Any
 
 import requests
 from bs4 import BeautifulSoup
@@ -43,6 +43,7 @@ def load_html_file(html_file: Path) -> BeautifulSoup:
     with open(html_file) as f:
         html = f.read()
     return BeautifulSoup(html, features="html.parser")
+
 
 class UrlFile:
     name: str
@@ -127,18 +128,17 @@ class HtmlFile(UrlFile):
             return BeautifulSoup(f.read(), features="html.parser")
 
 
-
 class Transform:
     name: str
     schema: StructType
 
     def __init__(
-            self,
-            spark: SparkSession,
-            catalog_name: str,
-            schema_name: str,
-            file_lookup: dict = dict(),
-        ):
+        self,
+        spark: SparkSession,
+        catalog_name: str,
+        schema_name: str,
+        file_lookup: dict = dict(),
+    ):
         self.spark = spark
         self.catalog_name = catalog_name
         self.schema_name = schema_name
@@ -162,7 +162,7 @@ class Transform:
             for t in self.spark.catalog.listTables(dbName=self.schema_name, pattern=self.name):
                 if t.name == self.name:
                     return True
-        except:
+        except:  # noqa: E722
             return False
 
     def save(self) -> None:

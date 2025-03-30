@@ -1,9 +1,10 @@
+from mikeformation.utils import HtmlFile
+
 from .html_files import (
     DymDomProteinToMovement,
     DyndomProtein,
     PscProtein,
 )
-from mikeformation.utils import HtmlFile
 
 extracts: list[HtmlFile] = [
     DymDomProteinToMovement,
