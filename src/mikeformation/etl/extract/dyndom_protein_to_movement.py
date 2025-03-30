@@ -10,7 +10,7 @@ from pyspark.sql.types import (
     StructType,
 )
 
-from mikeformation.transform.utils import TransformConfig, download_html, load_html_file
+from mikeformation.utils import TransformConfig, download_html, load_html_file
 
 logger = logging.getLogger(__name__)
 

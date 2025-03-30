@@ -1,8 +1,8 @@
 import argparse
-import sys
 import logging
+import sys
 
-from mikeformation import transform
+from mikeformation.etl import runner as etl_runner
 
 
 def configure_logging(loglevel: int | None = None) -> None:
@@ -19,6 +19,7 @@ def configure_logging(loglevel: int | None = None) -> None:
         streamHandler.setFormatter(formatter)
         logger.addHandler(streamHandler)
         return
+
 
 def parse_args(args: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser()
@@ -41,8 +42,8 @@ def parse_args(args: list[str]) -> argparse.Namespace:
 
     sub_parser = parser.add_subparsers()
 
-    parser_transform = sub_parser.add_parser("transform")
-    parser_transform.set_defaults(func=transform.runner)
+    parser_etl = sub_parser.add_parser("etl")
+    parser_etl.set_defaults(func=etl_runner)
 
     return parser.parse_args(args)
 
