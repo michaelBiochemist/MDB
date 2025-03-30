@@ -1,5 +1,5 @@
 import logging
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import requests
@@ -55,18 +55,53 @@ def load_html_file(html_file: Path) -> BeautifulSoup:
     return BeautifulSoup(html, features="html.parser")
 
 
-@dataclass
-class TransformConfig:
+class HtmlFile:
     name: str
-    schema: StructType
+    url: str
+
+    def __init__(self, base_path: Path):
+        self.base_path = Path(base_path) if not isinstance(base_path, Path) else base_path
+
+        if self.name is None:
+            raise NotImplementedError("name is required")
+        if self.url is None:
+            raise NotImplementedError("url is required")
+
+    @property
+    def path(self) -> Path:
+        return self.base_path.joinpath(f"{self.name}.html")
+
+    def download(self) -> Path:
+        r = requests.get(self.url, verify=False)
+        html = r.text
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with open(self.path, "w") as f:
+            f.write(html)
+        return self.path
+
+    @property
+    def exists(self) -> bool:
+        return self.path.exists()
+
+    @property
+    def html(self) -> BeautifulSoup:
+        with open(self.path) as f:
+            html = f.read()
+        return BeautifulSoup(html, features="html.parser")
 
 
 class Transform:
     name: str
     schema: StructType
 
-    def __init__(self, spark: SparkSession):
+    def __init__(self, spark: SparkSession, file_lookup: dict = dict()):
         self.spark = spark
+        self.file_lookup = file_lookup
+
+        if self.name is None:
+            raise NotImplementedError("name is required")
+        if self.schema is None:
+            raise NotImplementedError("schema is required")
 
     def df(self) -> DataFrame:
         raise NotImplementedError()

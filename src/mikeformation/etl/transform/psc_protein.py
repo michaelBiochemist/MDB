@@ -1,5 +1,4 @@
 import logging
-from pathlib import Path
 
 from pyspark.sql.dataframe import DataFrame
 from pyspark.sql.types import (
@@ -10,7 +9,7 @@ from pyspark.sql.types import (
     StructType,
 )
 
-from mikeformation.utils import Transform, download_html, load_html_file
+from mikeformation.utils import Transform
 
 logger = logging.getLogger(__name__)
 
@@ -36,10 +35,7 @@ class PscProtein(Transform):
     # fmt: on
 
     def df(self) -> DataFrame:
-        url = "https://idp1.force.cs.is.nagoya-u.ac.jp/pscdb/table.html"
-        path_downloads: Path = Path("data/html")
-        path = path_downloads.joinpath(f"{self.name}.html")
-        html_parser = load_html_file(download_html(url, path) if not path.exists() else path)
+        html_parser = self.file_lookup["psc_protein"].html
 
         table = html_parser.find_all("table")[0]
         rows = list()

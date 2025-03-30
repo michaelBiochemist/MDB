@@ -1,6 +1,5 @@
 import logging
 import re
-from pathlib import Path
 
 from pyspark.sql.dataframe import DataFrame
 from pyspark.sql.types import (
@@ -9,7 +8,7 @@ from pyspark.sql.types import (
     StructType,
 )
 
-from mikeformation.utils import Transform, download_html, load_html_file
+from mikeformation.utils import Transform
 
 logger = logging.getLogger(__name__)
 
@@ -30,10 +29,7 @@ class DyndomProteinToMovement(Transform):
     )
 
     def df(self) -> DataFrame:
-        url = "https://dyndom.cmp.uea.ac.uk/dyndom/browse.do?type=NR&id=20b948a5f20258fb376c386f02534"  # noqa: E501
-        path_downloads: Path = Path("data/html")
-        path = path_downloads.joinpath(f"{self.name}.html")
-        html_parser = load_html_file(download_html(url, path) if not path.exists() else path)  # noqa: E501
+        html_parser = self.file_lookup["dyndom_protein_to_movement"].html
 
         table = html_parser.find_all("table")[1]
         data = list()
