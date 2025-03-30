@@ -1,5 +1,6 @@
 import logging
 
+from bs4 import BeautifulSoup
 from pyspark.sql.dataframe import DataFrame
 from pyspark.sql.types import (
     ArrayType,
@@ -9,12 +10,12 @@ from pyspark.sql.types import (
     StructType,
 )
 
-from mikeformation.utils import Transform
+from mikeformation.utils import SparkDataFrame
 
 logger = logging.getLogger(__name__)
 
 
-class PscProtein(Transform):
+class PscProtein(SparkDataFrame):
     # fmt: off
     name = "psc_protein"
     schema = StructType([
@@ -35,7 +36,7 @@ class PscProtein(Transform):
     # fmt: on
 
     def make(self) -> DataFrame:
-        html_parser = self.file_lookup["psc_protein"].load()
+        html_parser = BeautifulSoup(self.file_lookup["psc_protein_html"].load(), features="html.parser")
 
         table = html_parser.find_all("table")[0]
         rows = list()

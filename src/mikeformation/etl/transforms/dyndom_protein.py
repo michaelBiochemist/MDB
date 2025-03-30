@@ -1,6 +1,7 @@
 import logging
 import re
 
+from bs4 import BeautifulSoup
 from pyspark.sql.dataframe import DataFrame
 from pyspark.sql.types import (
     IntegerType,
@@ -9,12 +10,12 @@ from pyspark.sql.types import (
     StructType,
 )
 
-from mikeformation.utils import Transform
+from mikeformation.utils import SparkDataFrame
 
 logger = logging.getLogger(__name__)
 
 
-class DyndomProtein(Transform):
+class DyndomProtein(SparkDataFrame):
     name = "dyndom_protein"
     schema = StructType(
         [
@@ -30,7 +31,7 @@ class DyndomProtein(Transform):
     )
 
     def make(self) -> DataFrame:
-        html_parser = self.file_lookup["dyndom_protein"].load()
+        html_parser = BeautifulSoup(self.file_lookup["dyndom_protein_html"].load(), features="html.parser")
 
         table = html_parser.find_all("table")[1].find_all("table")[0]
         data = list()

@@ -1,10 +1,13 @@
+import os
 import json
 import logging
+import pkgutil
+import importlib
+import inspect
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterable
 
 import requests
-from bs4 import BeautifulSoup
 from pyspark.sql import SparkSession
 from pyspark.sql.dataframe import DataFrame
 from pyspark.sql.types import StructType
@@ -30,37 +33,17 @@ def get_spark(app_name: str = "mikeformation") -> SparkSession:
     )
 
 
-def download_html(url: str, path: Path) -> Path:
-    r = requests.get(url, verify=False)
-    html = r.text
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w") as f:
-        f.write(html)
-    return path
-
-
-def load_html_file(html_file: Path) -> BeautifulSoup:
-    with open(html_file) as f:
-        html = f.read()
-    return BeautifulSoup(html, features="html.parser")
-
-
-class UrlFile:
+class Transform:
     name: str
 
-    def __init__(self, base_path: Path):
-        self.base_path = Path(base_path) if not isinstance(base_path, Path) else base_path
+    def __init__(self):
 
         if self.name is None:
             raise NotImplementedError("name is required")
 
     @property
-    def path(self) -> Path:
-        raise NotImplementedError()
-
-    @property
     def exists(self) -> bool:
-        return self.path.exists()
+        raise NotImplementedError()
 
     def make(self) -> Any:
         raise NotImplementedError()
@@ -71,18 +54,62 @@ class UrlFile:
     def load(self) -> Any:
         raise NotImplementedError()
 
+    @classmethod
+    def depends_on(self) -> list[str]:
+        return []
 
-class ApiFile(UrlFile):
+
+class HtmlFile(Transform):
+    name: str
+    url: str
 
     def __init__(self, base_path: Path):
-        super().__init__(base_path=base_path)
+        super().__init__()
+
+        self.base_path = Path(base_path) if not isinstance(base_path, Path) else base_path
+
+        if self.url is None:
+            raise NotImplementedError("url is required")
+
+    @property
+    def path(self) -> Path:
+        return self.base_path.joinpath("html").joinpath(f"{self.name}.html")
+
+    @property
+    def exists(self) -> bool:
+        return self.path.exists()
+
+    def make(self) -> str:
+        r = requests.get(self.url, verify=False)
+        return r.text
+
+    def save(self) -> None:
+        logger.info(f"Saving file {self.name}")
+        data = self.make()
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with open(self.path, "w") as f:
+            f.write(data)
+
+    def load(self) -> str:
+        logger.info(f"Loading file {self.name}")
+        with open(self.path) as f:
+            return f.read()
+
+
+class JsonFile(Transform):
+
+    def __init__(self, base_path: Path):
+        super().__init__()
+
+        self.base_path = Path(base_path) if not isinstance(base_path, Path) else base_path
 
     @property
     def path(self) -> Path:
         return self.base_path.joinpath("json").joinpath(f"{self.name}.json")
 
-    def make(self) -> Any:
-        raise NotImplementedError()
+    @property
+    def exists(self) -> bool:
+        return self.path.exists()
 
     def save(self) -> None:
         logger.info(f"Saving file {self.name}")
@@ -97,39 +124,7 @@ class ApiFile(UrlFile):
             return json.load(f)
 
 
-class HtmlFile(UrlFile):
-    name: str
-    url: str
-
-    def __init__(self, base_path: Path):
-        super().__init__(base_path=base_path)
-
-        if self.url is None:
-            raise NotImplementedError("url is required")
-
-    @property
-    def path(self) -> Path:
-        return self.base_path.joinpath("html").joinpath(f"{self.name}.html")
-
-    def make(self) -> str:
-        r = requests.get(self.url, verify=False)
-        return r.text
-
-    def save(self) -> None:
-        logger.info(f"Saving file {self.name}")
-        data = self.make()
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        with open(self.path, "w") as f:
-            f.write(data)
-
-    def load(self) -> BeautifulSoup:
-        logger.info(f"Loading file {self.name}")
-        with open(self.path) as f:
-            return BeautifulSoup(f.read(), features="html.parser")
-
-
-class Transform:
-    name: str
+class SparkDataFrame(Transform):
     schema: StructType
 
     def __init__(
@@ -137,24 +132,21 @@ class Transform:
         spark: SparkSession,
         catalog_name: str,
         schema_name: str,
-        file_lookup: dict = dict(),
     ):
+        super().__init__()
         self.spark = spark
         self.catalog_name = catalog_name
         self.schema_name = schema_name
-        self.file_lookup = file_lookup
 
-        if self.name is None:
-            raise NotImplementedError("name is required")
         if self.schema is None:
             raise NotImplementedError("schema is required")
-
-    def make(self) -> DataFrame:
-        raise NotImplementedError()
 
     @property
     def table_id(self) -> str:
         return f"{self.catalog_name}.{self.schema_name}.{self.name}"
+
+    def make(self) -> DataFrame:
+        raise NotImplementedError()
 
     @property
     def exists(self) -> bool:
@@ -170,6 +162,63 @@ class Transform:
         df = self.make()
         df.write.saveAsTable(self.table_id, format="parquet", mode="overwrite")
 
-    def load(self) -> BeautifulSoup:
+    def load(self) -> DataFrame:
         logger.info(f"Loading table {self.table_id}")
         self.spark.read.table(self.table_id)
+
+def get_subclasses(parent_class, *, target_path: str, target_package: str) -> list:
+    """
+    Retrieves a list of all subclasses of parent_class within a target directory/package.
+    Useful for recursively generating a list of Transforms from a folder.
+
+    Args:
+        parent_class (cls): Parent class, the children of which will be found and returned.
+        target_path (str): Path to search (absolute)
+        target_package (str): Path to search (relative), in package notation (folder.sub.sub)
+    Returns:
+        class_list (list[cls]): List of all child classes in path and package.
+    """
+    subclasses = set()
+    for (_, module_name, is_package) in pkgutil.iter_modules([target_path]):
+        if is_package:
+            subclasses = subclasses.union(
+                get_subclasses(
+                    parent_class=parent_class,
+                    target_path=os.path.join(target_path, module_name),
+                    target_package=target_package + "." + module_name,
+                )
+            )
+        else:
+            module = importlib.import_module(target_package + "." + module_name)
+            for attribute_name in dir(module):
+                attribute = getattr(module, attribute_name)
+                if (
+                    inspect.isclass(attribute)
+                    and issubclass(attribute, parent_class)
+                    and not attribute.__module__ == parent_class.__module__
+                ):
+                    subclasses.add(attribute)
+
+    return list(subclasses)
+
+def check_duplicate_names_in_class_list(class_list: Iterable):
+    def_set = set()
+    dups = set(
+        [
+            c.name
+            for c in class_list
+            if c.name in def_set
+            or (def_set.add(c.name))
+            or False
+        ]
+    )
+    if dups:
+        for dup in dups:
+            raise ImportError(
+                "Transform '{dup}' is defined in more than one class:\n{c}".format(
+                    dup=dup,
+                    c="\n".join([str(c) for c in class_list if c.name == dup])
+                )
+            )
+
+class Source:
