@@ -1,0 +1,37 @@
+{
+  "query": {
+    "type": "group",
+    "logical_operator": "and",
+    "nodes": [
+      {
+        "type": "terminal",
+        "service": "full_text",
+        "parameters": {
+          "value": "Placeholder"
+        }
+      },
+      {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "rcsb_entry_info.polymer_entity_count_protein",
+              "operator": "greater",
+              "value": 1
+          }
+      },
+      {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "rcsb_entry_info.polymer_entity_count",
+              "operator": "greater",
+              "value": 1
+          }
+      }
+        ]
+      },
+  "return_type": "entry",
+  "request_options": {
+    "return_all_hits": true
+  }
+}
