@@ -11,7 +11,7 @@ logger = logging.getLogger(__name__)
 class CorePolymerEntityJson(JsonFile):
     name = "core_polymer_entity_json"
 
-    def make(self) -> dict:
+    def make(self) -> list | dict:
         df_polymer_entity = (
             self.source.load("core_entry")
             .select(

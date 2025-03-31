@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 class CoreEntryJson(JsonFile):
     name = "core_entry_json"
 
-    def make(self) -> dict:
+    def make(self) -> list | dict:
         psc_protein = self.source.load("psc_protein")
         psc_protein.createOrReplaceTempView("df_psc_protein")
         df_pdb_codes = self.spark.sql(

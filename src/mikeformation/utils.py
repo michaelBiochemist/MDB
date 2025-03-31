@@ -182,7 +182,7 @@ class JsonFile(Transform):
         with open(self.path, "w") as f:
             json.dump(data, f, indent=4, default=str)
 
-    def load(self) -> dict:
+    def load(self) -> list | dict:
         logger.info(f"Loading file {self.name}")
         with open(self.path) as f:
             return json.load(f)

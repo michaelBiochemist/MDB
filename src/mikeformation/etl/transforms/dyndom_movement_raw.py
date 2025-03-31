@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 class DymDomMovementRaw(JsonFile):
     name = "dyndom_movement_raw"
 
-    def make(self):
+    def make(self) -> list | dict:
         base_url = "https://dyndom.cmp.uea.ac.uk"
         df = self.source.load("dyndom_protein_to_movement").select("movement_url", "ddid")
 

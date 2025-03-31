@@ -11,7 +11,7 @@ logger = logging.getLogger(__name__)
 class UniprotComplexQueryRaw(JsonFile):
     name = "uniprot_complex_query_raw"
 
-    def make(self) -> str:
+    def make(self) -> list | dict:
         df_uniprot = self.source.load("core_polymer_entity_uniprot").select("uniprot_id").distinct()
         rows = list()
         collection = df_uniprot.collect()
