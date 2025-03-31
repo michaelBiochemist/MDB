@@ -5,7 +5,7 @@ from pathlib import Path
 
 from mikeformation.etl.transforms import transforms
 from mikeformation.utils import (
-    HtmlFile,
+    TextFile,
     JsonFile,
     Source,
     SparkDataFrame,
@@ -37,8 +37,8 @@ def runner(args: argparse.Namespace) -> None:
                 catalog_name="local",
                 schema_name="mike",
             )
-        elif issubclass(transform, (HtmlFile, JsonFile)):
-            instantiated_transform: HtmlFile | JsonFile = transform(
+        elif issubclass(transform, (TextFile, JsonFile)):
+            instantiated_transform: TextFile | JsonFile = transform(
                 spark=spark,
                 source=Source(source_map),
                 base_path=Path("data"),

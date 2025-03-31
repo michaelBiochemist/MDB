@@ -2,11 +2,15 @@ import logging
 
 import requests
 
-from mikeformation.utils import HtmlFile
+from mikeformation.utils import TextFile
 
 logger = logging.getLogger(__name__)
 
 
-class ScopeMainFile(HtmlFile):
+class ScopeMainFile(TextFile):
     name = "scope_main_file"
-    url = "https://scop.berkeley.edu/downloads/parse/dir.cla.scope.2.08-stable.txt"
+
+    def make(self) -> str:
+        url = "https://scop.berkeley.edu/downloads/parse/dir.cla.scope.2.08-stable.txt"
+        r = requests.get(url, verify=False)
+        return r.text

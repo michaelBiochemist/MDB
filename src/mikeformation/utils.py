@@ -131,29 +131,21 @@ class Transform:
         return sorted(list(depencencies))
 
 
-class HtmlFile(Transform):
+class TextFile(Transform):
     name: str
-    url: str
 
     def __init__(self, spark: SparkSession, source: Source, base_path: Path):
         super().__init__(spark=spark, source=source)
 
         self.base_path = Path(base_path) if not isinstance(base_path, Path) else base_path
 
-        if self.url is None:
-            raise NotImplementedError("url is required")
-
     @property
     def path(self) -> Path:
-        return self.base_path.joinpath("html").joinpath(f"{self.name}.html")
+        return self.base_path.joinpath("text").joinpath(f"{self.name}.txt")
 
     @property
     def exists(self) -> bool:
         return self.path.exists()
-
-    def make(self) -> str:
-        r = requests.get(self.url, verify=False)
-        return r.text
 
     def save(self) -> None:
         logger.info(f"Saving file {self.name}")
