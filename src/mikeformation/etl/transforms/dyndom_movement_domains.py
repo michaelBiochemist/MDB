@@ -36,9 +36,9 @@ class DyndomMovementDomains(SparkDataFrame):
             soup = BeautifulSoup(page["html"], features="html.parser")
             section = soup.find(id="domains")
             if section:
-                row = dict()
                 table = section.find_all("table")[0]
                 for tr in table.find_all("tr"):
+                    row = dict()
                     row["ddid"] = page["ddid"]
                     for column_idx, column in enumerate(tr.find_all("td")):
                         value = column.text.strip()
