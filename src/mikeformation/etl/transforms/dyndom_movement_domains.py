@@ -1,15 +1,14 @@
 import logging
-import re
 
 from bs4 import BeautifulSoup
 from pyspark.sql.dataframe import DataFrame
 from pyspark.sql.types import (
+    ArrayType,
+    DecimalType,
+    IntegerType,
     StringType,
     StructField,
     StructType,
-    DecimalType,
-    IntegerType,
-    ArrayType,
 )
 
 from mikeformation.utils import SparkDataFrame
@@ -24,7 +23,7 @@ class DyndomMovementDomains(SparkDataFrame):
             StructField(name="ddid", dataType=StringType()),
             StructField(name="domain_id", dataType=IntegerType()),
             StructField(name="domain_size", dataType=IntegerType()),
-            StructField(name="backbone_rmsd", dataType=DecimalType(5,2)),
+            StructField(name="backbone_rmsd", dataType=DecimalType(5, 2)),
             StructField(name="residues", dataType=ArrayType(elementType=StringType())),
         ]
     )
@@ -41,7 +40,7 @@ class DyndomMovementDomains(SparkDataFrame):
                 table = section.find_all("table")[0]
                 for tr in table.find_all("tr"):
                     row["ddid"] = page["ddid"]
-                    for column_idx, column in enumerate(tr.find_all('td')):
+                    for column_idx, column in enumerate(tr.find_all("td")):
                         value = column.text.strip()
                         if column_idx == 0:
                             row["domain_id"] = int(value)
@@ -50,7 +49,7 @@ class DyndomMovementDomains(SparkDataFrame):
                         elif column_idx == 2:
                             row["backbone_rmsd"] = float(value)
                         elif column_idx == 3:
-                            value = value.replace(' ','').replace('\n','').replace('\xa0',',').split(",")
+                            value = value.replace(" ", "").replace("\n", "").replace("\xa0", ",").split(",")
                             row["residues"] = value
                     rows.append(row)
         return self.spark.createDataFrame(data=rows)

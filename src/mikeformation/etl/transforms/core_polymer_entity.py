@@ -1,39 +1,48 @@
-from mikeformation.utils import SparkDataFrame
-
 from pyspark.sql.dataframe import DataFrame
-from pyspark.sql.types import StructType, StructField, StringType, IntegerType, ArrayType, MapType, DecimalType
+from pyspark.sql.types import (
+    ArrayType,
+    DecimalType,
+    IntegerType,
+    StringType,
+    StructField,
+    StructType,
+)
+
+from mikeformation.utils import SparkDataFrame
 
 
 class CorePolymerEntity(SparkDataFrame):
     name = "core_polymer_entity"
-    schema = StructType([
-        StructField(name="pdbid", dataType=StringType()),
-        StructField(name="polymer_entity_id", dataType=StringType()),
-        StructField(name="nstd_linkage", dataType=StringType()),
-        StructField(name="nstd_monomer", dataType=StringType()),
-        StructField(name="pdbx_seq_one_letter_code", dataType=StringType()),
-        StructField(name="pdbx_seq_one_letter_code_can", dataType=StringType()),
-        StructField(name="pdbx_strand_id", dataType=ArrayType(elementType=StringType())), # "A,B",
-        StructField(name="pdbx_target_identifier", dataType=StringType()),
-        StructField(name="rcsb_artifact_monomer_count", dataType=IntegerType()),
-        StructField(name="rcsb_conflict_count", dataType=IntegerType()),
-        StructField(name="rcsb_deletion_count", dataType=IntegerType()),
-        StructField(name="rcsb_entity_polymer_type", dataType=StringType()),
-        StructField(name="rcsb_insertion_count", dataType=IntegerType()),
-        StructField(name="rcsb_mutation_count", dataType=IntegerType()),
-        StructField(name="rcsb_non_std_monomer_count", dataType=IntegerType()),
-        StructField(name="rcsb_non_std_monomers", dataType=ArrayType(elementType=StringType())), # ["MSE"],
-        StructField(name="rcsb_sample_sequence_length", dataType=IntegerType()),
-        StructField(name="type", dataType=StringType()),
-        StructField(name="formula_weight", dataType=DecimalType(38,5)),
-        StructField(name="pdbx_description", dataType=StringType()),
-        StructField(name="pdbx_ec", dataType=StringType()),
-        StructField(name="pdbx_number_of_molecules", dataType=IntegerType()),
-        StructField(name="rcsb_multiple_source_flag", dataType=StringType()),
-        StructField(name="rcsb_source_part_count", dataType=IntegerType()),
-        StructField(name="rcsb_source_taxonomy_count", dataType=IntegerType()),
-        StructField(name="src_method", dataType=StringType()),
-    ])
+    schema = StructType(
+        [
+            StructField(name="pdbid", dataType=StringType()),
+            StructField(name="polymer_entity_id", dataType=StringType()),
+            StructField(name="nstd_linkage", dataType=StringType()),
+            StructField(name="nstd_monomer", dataType=StringType()),
+            StructField(name="pdbx_seq_one_letter_code", dataType=StringType()),
+            StructField(name="pdbx_seq_one_letter_code_can", dataType=StringType()),
+            StructField(name="pdbx_strand_id", dataType=ArrayType(elementType=StringType())),  # "A,B",
+            StructField(name="pdbx_target_identifier", dataType=StringType()),
+            StructField(name="rcsb_artifact_monomer_count", dataType=IntegerType()),
+            StructField(name="rcsb_conflict_count", dataType=IntegerType()),
+            StructField(name="rcsb_deletion_count", dataType=IntegerType()),
+            StructField(name="rcsb_entity_polymer_type", dataType=StringType()),
+            StructField(name="rcsb_insertion_count", dataType=IntegerType()),
+            StructField(name="rcsb_mutation_count", dataType=IntegerType()),
+            StructField(name="rcsb_non_std_monomer_count", dataType=IntegerType()),
+            StructField(name="rcsb_non_std_monomers", dataType=ArrayType(elementType=StringType())),  # ["MSE"],
+            StructField(name="rcsb_sample_sequence_length", dataType=IntegerType()),
+            StructField(name="type", dataType=StringType()),
+            StructField(name="formula_weight", dataType=DecimalType(38, 5)),
+            StructField(name="pdbx_description", dataType=StringType()),
+            StructField(name="pdbx_ec", dataType=StringType()),
+            StructField(name="pdbx_number_of_molecules", dataType=IntegerType()),
+            StructField(name="rcsb_multiple_source_flag", dataType=StringType()),
+            StructField(name="rcsb_source_part_count", dataType=IntegerType()),
+            StructField(name="rcsb_source_taxonomy_count", dataType=IntegerType()),
+            StructField(name="src_method", dataType=StringType()),
+        ]
+    )
 
     def make(self) -> DataFrame:
         rows = list()

@@ -1,18 +1,18 @@
 import importlib
-import re
 import inspect
 import json
 import logging
 import os
 import pkgutil
+import re
 from pathlib import Path
 from typing import Any, Iterable
 
 import requests
 from pyspark.sql import SparkSession
+from pyspark.sql import functions as F
 from pyspark.sql.dataframe import DataFrame
 from pyspark.sql.types import StructType
-from pyspark.sql import functions as F
 
 logger = logging.getLogger(__name__)
 
@@ -34,6 +34,7 @@ def get_spark(app_name: str = "mikeformation") -> SparkSession:
         .getOrCreate()
     )
 
+
 def get_subclasses(parent_class, *, target_path: str, target_package: str) -> list:
     """
     Retrieves a list of all subclasses of parent_class within a target directory/package.
@@ -47,7 +48,7 @@ def get_subclasses(parent_class, *, target_path: str, target_package: str) -> li
         class_list (list[cls]): List of all child classes in path and package.
     """
     subclasses = set()
-    for (_, module_name, is_package) in pkgutil.iter_modules([target_path]):
+    for _, module_name, is_package in pkgutil.iter_modules([target_path]):
         if is_package:
             subclasses = subclasses.union(
                 get_subclasses(
@@ -69,26 +70,19 @@ def get_subclasses(parent_class, *, target_path: str, target_package: str) -> li
 
     return list(subclasses)
 
+
 def check_duplicate_names_in_class_list(class_list: Iterable):
     def_set = set()
-    dups = set(
-        [
-            c.name
-            for c in class_list
-            if c.name in def_set
-            or (def_set.add(c.name))
-            or False
-        ]
-    )
+    dups = set([c.name for c in class_list if c.name in def_set or (def_set.add(c.name)) or False])
     if dups:
         for dup in dups:
             raise ImportError(
                 "Transform '{dup}' is defined in more than one class:\n{c}".format(
-                    dup=dup,
-                    c="\n".join([str(c) for c in class_list if c.name == dup])
+                    dup=dup, c="\n".join([str(c) for c in class_list if c.name == dup])
                 )
             )
     return class_list
+
 
 class Source:
     def __init__(self, source_map: dict[str, "Transform"]):
@@ -98,6 +92,7 @@ class Source:
         if source_name not in self.source_map:
             raise FileNotFoundError(f"Object '{source_name}' not found!")
         return self.source_map[source_name].load()
+
 
 class Transform:
     name: str
@@ -130,13 +125,7 @@ class Transform:
         the MRO (method resolution order).
         """
         if recursive:
-            return "\n\n".join(
-                [
-                    inspect.getsource(m)
-                    for m in inspect.getmro(cls)
-                    if not m.__name__ == "object"
-                ]
-            )
+            return "\n\n".join([inspect.getsource(m) for m in inspect.getmro(cls) if not m.__name__ == "object"])
         return inspect.getsource(cls)
 
     @classmethod
@@ -154,7 +143,7 @@ class HtmlFile(Transform):
     name: str
     url: str
 
-    def __init__(self, spark: SparkSession,source: Source, base_path: Path):
+    def __init__(self, spark: SparkSession, source: Source, base_path: Path):
         super().__init__(spark=spark, source=source)
 
         self.base_path = Path(base_path) if not isinstance(base_path, Path) else base_path

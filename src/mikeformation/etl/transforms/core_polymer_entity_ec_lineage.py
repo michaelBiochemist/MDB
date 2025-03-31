@@ -1,18 +1,20 @@
-from mikeformation.utils import SparkDataFrame
-
 from pyspark.sql.dataframe import DataFrame
-from pyspark.sql.types import StructType, StructField, StringType, IntegerType, ArrayType, MapType, DecimalType
+from pyspark.sql.types import IntegerType, StringType, StructField, StructType
+
+from mikeformation.utils import SparkDataFrame
 
 
 class CorePolymerEntityEcLineage(SparkDataFrame):
     name = "core_polymer_entity_ec_lineage"
-    schema = StructType([
-        StructField(name="pdbid", dataType=StringType()),
-        StructField(name="polymer_entity_id", dataType=StringType()),
-        StructField(name="depth", dataType=IntegerType()),
-        StructField(name="ec_lineage_id", dataType=StringType()),
-        StructField(name="name", dataType=StringType()),
-    ])
+    schema = StructType(
+        [
+            StructField(name="pdbid", dataType=StringType()),
+            StructField(name="polymer_entity_id", dataType=StringType()),
+            StructField(name="depth", dataType=IntegerType()),
+            StructField(name="ec_lineage_id", dataType=StringType()),
+            StructField(name="name", dataType=StringType()),
+        ]
+    )
 
     def make(self) -> DataFrame:
         rows = list()

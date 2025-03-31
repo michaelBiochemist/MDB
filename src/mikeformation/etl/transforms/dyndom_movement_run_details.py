@@ -1,26 +1,36 @@
-from mikeformation.utils import SparkDataFrame
-from bs4 import BeautifulSoup
-import re
 import logging
+import re
 
+from bs4 import BeautifulSoup
 from pyspark.sql.dataframe import DataFrame
-from pyspark.sql.types import StructType, StructField, IntegerType, StringType, DecimalType
+from pyspark.sql.types import (
+    DecimalType,
+    IntegerType,
+    StringType,
+    StructField,
+    StructType,
+)
+
+from mikeformation.utils import SparkDataFrame
 
 logger = logging.getLogger(__name__)
 
+
 class DynDomMovementRunDetails(SparkDataFrame):
     name = "dyndom_movement_run_details"
-    schema = StructType([
-        StructField("ddid", dataType=StringType()),
-        StructField("name", dataType=StringType()),
-        StructField("conformer_1_pdbid", dataType=StringType()),
-        StructField("conformer_1_chain", dataType=StringType()),
-        StructField("conformer_2_pdbid", dataType=StringType()),
-        StructField("conformer_2_chain", dataType=StringType()),
-        StructField("window_length", dataType=IntegerType()),
-        StructField("minimum_ratio", dataType=DecimalType(10,9)),
-        StructField("minimum_domain_size", dataType=IntegerType()),
-    ])
+    schema = StructType(
+        [
+            StructField("ddid", dataType=StringType()),
+            StructField("name", dataType=StringType()),
+            StructField("conformer_1_pdbid", dataType=StringType()),
+            StructField("conformer_1_chain", dataType=StringType()),
+            StructField("conformer_2_pdbid", dataType=StringType()),
+            StructField("conformer_2_chain", dataType=StringType()),
+            StructField("window_length", dataType=IntegerType()),
+            StructField("minimum_ratio", dataType=DecimalType(10, 9)),
+            StructField("minimum_domain_size", dataType=IntegerType()),
+        ]
+    )
 
     def make(self) -> DataFrame:
         pages = self.source.load("dyndom_movement_raw")

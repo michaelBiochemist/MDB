@@ -1,17 +1,20 @@
+from pyspark.sql.dataframe import DataFrame
+from pyspark.sql.types import IntegerType, StringType, StructField, StructType
+
 from mikeformation.utils import SparkDataFrame
 
-from pyspark.sql.dataframe import DataFrame
-from pyspark.sql.types import StructType, StructField, StringType, IntegerType
 
 class CorePolymerEntityEnzymeClassCombined(SparkDataFrame):
     name = "core_polymer_entity_enzyme_class_combined"
-    schema = StructType([
-        StructField(name="pdbid", dataType=StringType()),
-        StructField(name="polymer_entity_id", dataType=StringType()),
-        StructField(name="depth", dataType=IntegerType()),
-        StructField(name="ec_lineage_id", dataType=StringType()),
-        StructField(name="provenance_source", dataType=StringType()),
-    ])
+    schema = StructType(
+        [
+            StructField(name="pdbid", dataType=StringType()),
+            StructField(name="polymer_entity_id", dataType=StringType()),
+            StructField(name="depth", dataType=IntegerType()),
+            StructField(name="ec_lineage_id", dataType=StringType()),
+            StructField(name="provenance_source", dataType=StringType()),
+        ]
+    )
 
     def make(self) -> DataFrame:
         rows = list()
