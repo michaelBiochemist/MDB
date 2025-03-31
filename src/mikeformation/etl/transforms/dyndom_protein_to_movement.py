@@ -42,10 +42,8 @@ class DyndomProteinToMovement(SparkDataFrame):
                 continue
             values = list()
             for td_i, td in enumerate(tr.find_all("td")):
-                # print(f"{tr_i=},{td_i=},{td=}")
-                value = td.text.replace("\n", "").replace("\t", "").replace(" ", "").strip()
                 if td_i == 0:
-                    protein_name = value
+                    protein_name = td.text.strip()
                     values.append(protein_name)
                 elif td_i == 1:
 
@@ -68,7 +66,7 @@ class DyndomProteinToMovement(SparkDataFrame):
                     values.append(None if not conformer_2_pdbid else conformer_2_pdbid[0])
                     values.append(None if not conformer_2_chain else conformer_2_chain[0])
                 elif td_i == 2:
-                    family_id = value
+                    family_id = td.text.strip()
                     family_url = td.find_all("a")
                     values.append(family_id)
                     values.append(None if not family_url else family_url[0].get("href"))
