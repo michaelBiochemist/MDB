@@ -8,7 +8,6 @@ import re
 from pathlib import Path
 from typing import Any, Iterable
 
-import requests
 from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 from pyspark.sql.dataframe import DataFrame

@@ -1,4 +1,5 @@
 import logging
+
 import requests
 
 from mikeformation.utils import TextFile
