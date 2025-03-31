@@ -21,7 +21,7 @@ def search(payload_file, fulltext_query):
     # print(json.dumps(r.json(), indent=4))
 
 
-print(search("test_payload.json", "P0DTD1"))  # uniprot for groel: 'P0A6F5'
+print(search("examples/test_payload.json", "P0DTD1"))  # uniprot for groel: 'P0A6F5'
 
 """
 there are 3 protein motion databases we need to merge:
