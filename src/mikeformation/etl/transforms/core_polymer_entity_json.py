@@ -25,9 +25,7 @@ class CorePolymerEntityJson(JsonFile):
         results = list()
         for i, row in enumerate(collection, start=1):
             try:
-                logger.info(
-                    f"Downloading data for polymer_entity {i} of {len(collection)}: {row.pdbid=},{row.polymer_entity_id=}"  # noqa: E501
-                )
+                logger.info(f"Downloading data for polymer_entity {i} of {len(collection)}: {row.pdbid=},{row.polymer_entity_id=}")  # noqa: E501
                 url = f"https://data.rcsb.org/rest/v1/core/polymer_entity/{row.pdbid}/{row.polymer_entity_id}"
                 r = requests.get(url)
                 result = r.json()

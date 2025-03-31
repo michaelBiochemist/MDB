@@ -61,11 +61,7 @@ def get_subclasses(parent_class, *, target_path: str, target_package: str) -> li
             module = importlib.import_module(target_package + "." + module_name)
             for attribute_name in dir(module):
                 attribute = getattr(module, attribute_name)
-                if (
-                    inspect.isclass(attribute)
-                    and issubclass(attribute, parent_class)
-                    and not attribute.__module__ == parent_class.__module__
-                ):
+                if inspect.isclass(attribute) and issubclass(attribute, parent_class) and not attribute.__module__ == parent_class.__module__:
                     subclasses.add(attribute)
 
     return list(subclasses)
@@ -76,11 +72,7 @@ def check_duplicate_names_in_class_list(class_list: Iterable):
     dups = set([c.name for c in class_list if c.name in def_set or (def_set.add(c.name)) or False])
     if dups:
         for dup in dups:
-            raise ImportError(
-                "Transform '{dup}' is defined in more than one class:\n{c}".format(
-                    dup=dup, c="\n".join([str(c) for c in class_list if c.name == dup])
-                )
-            )
+            raise ImportError("Transform '{dup}' is defined in more than one class:\n{c}".format(dup=dup, c="\n".join([str(c) for c in class_list if c.name == dup])))
     return class_list
 
 

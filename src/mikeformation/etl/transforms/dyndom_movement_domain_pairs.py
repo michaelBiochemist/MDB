@@ -61,9 +61,8 @@ class DynDomMovementDomainPairs(SparkDataFrame):
                     elif key in ("rotation_angle", "translation", "closure"):
                         transposed_row[key] = float(value)
                     elif key == "bending_residues":
-                        transposed_row[key] = [
-                            v.strip() for v in value.replace("\n", " ").replace(" ", "").split(delimiter) if v
-                        ]
+                        value = value.replace("\n", " ").replace(" ", "").split(delimiter)
+                        transposed_row[key] = [v.strip() for v in value if v]
 
                 rows.append(transposed_row)
 

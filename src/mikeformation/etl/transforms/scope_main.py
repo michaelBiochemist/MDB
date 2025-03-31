@@ -1,6 +1,5 @@
 import logging
 
-import requests
 from pyspark.sql.dataframe import DataFrame
 from pyspark.sql.types import (
     StringType,
@@ -27,10 +26,9 @@ class ScopeMain(SparkDataFrame):
     )
 
     def make(self) -> DataFrame:
-        url = "https://scop.berkeley.edu/downloads/parse/dir.cla.scope.2.08-stable.txt"
-        r = requests.get(url, verify=False)
+        data = self.source.load("scope_main_file")
         rows = list()
-        for line in r.text.split("\n")[4:]:
+        for line in data.split("\n")[4:-1]:
             row = dict()
             for column_idx, column_value in enumerate(line.split("\t")):
                 row[f"col{column_idx}"] = column_value
